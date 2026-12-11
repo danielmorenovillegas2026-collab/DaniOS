@@ -215,13 +215,16 @@
           mayoría de equipos.
         </p>
         <ul class="edition-data">
-          <li><span>Archivo</span> <code>DaniOS-amd-amd64-1.1-.iso</code></li>
-          <li><span>Tamaño</span> <strong id="size-amd">3,8 GB</strong></li>
+          <li><span>Archivo</span> <code>DaniOS-linux.1.1.iso</code></li>
+          <li><span>Tamaño</span> <strong id="size-amd">5,5 GB</strong></li>
+          <li><span>Partes</span> <strong>3</strong> · únelas con <code>unir.sh</code></li>
         </ul>
         <div class="dl-links">
-            <a class="btn primary" href="https://drive.google.com/file/d/1IYG_I5wMXSXo2WFz0rTFqYLxxUYo8i9Q/view?usp=sharing" target="_blank" rel="noopener">Descargar</a>
+            <a class="btn primary" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1/DaniOS-linux.1.1.iso.part1">Parte 1</a>
+            <a class="btn" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1/DaniOS-linux.1.1.iso.part2">Parte 2</a>
+            <a class="btn" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1/DaniOS-linux.1.1.iso.part3">Parte 3</a>
           </div>
-        <p class="sha">SHA-256: <code id="sha-amd">db1c41f23aac7aad13f9120177d41f6b55213f91eb0665e88a46e9461bf02823</code></p>
+        <p class="sha">SHA-256 (ISO unida): <code id="sha-amd">313fce60cec6c6bec8e9508b38a331658b071e2363be3bc832891a3e5a7ac708</code></p>
       </article>
 
       <article class="edition">
@@ -235,19 +238,30 @@
           hay NVIDIA, usa los gráficos libres igual que la edición AMD.
         </p>
         <ul class="edition-data">
-          <li><span>Archivo</span> <code>DaniOS-nvidia-1.1.iso</code></li>
-          <li><span>Tamaño</span> <strong id="size-nvidia">3,8 GB</strong></li>
+          <li><span>Archivo</span> <code>DaniOS-linux.1.1-nvidia.iso</code></li>
+          <li><span>Tamaño</span> <strong id="size-nvidia">5,5 GB</strong></li>
+          <li><span>Partes</span> <strong>3</strong> · únelas con <code>unir.sh</code></li>
         </ul>
         <div class="dl-links">
-            <a class="btn primary" href="https://drive.google.com/file/d/1OKdTvajsbBAxNWhxUh_HoraJDQ23i3W_/view?usp=sharing" target="_blank" rel="noopener">Descargar</a>
+            <a class="btn primary" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1/DaniOS-linux.1.1-nvidia.iso.part1">Parte 1</a>
+            <a class="btn" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1/DaniOS-linux.1.1-nvidia.iso.part2">Parte 2</a>
+            <a class="btn" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1/DaniOS-linux.1.1-nvidia.iso.part3">Parte 3</a>
           </div>
-        <p class="sha">SHA-256: <code id="sha-nvidia">49cfd1743971c77f33edc80a56ea368a61d2db299a5298b2686a6311af66f546</code></p>
+        <p class="sha">SHA-256 (ISO unida): <code id="sha-nvidia">a0cdf7cf3447dcb050b5f9a65a32f261a9e20398909ee6cb5f45e593f040a659</code></p>
       </article>
     </div>
 
+
+    <p class="note">
+      Cada ISO se publica en <strong>3 partes</strong> de menos de 2 GB
+      (límite de GitHub Releases). Descarga las tres en la misma carpeta y
+      ejecuta <code>./unir.sh NOMBRE-DE-LA-ISO</code>: las une y comprueba el
+      SHA-256. También puedes bajar <a href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1/unir.sh"><code>unir.sh</code></a>.
+    </p>
+
     <h3>Graba un USB</h3>
 <pre><code>lsblk                                  # identifica tu USB (sdc, sdd…)
-sudo dd if=DaniOS-amd-amd64-1.1-.iso of=/dev/sdX bs=4M status=progress oflag=sync</code></pre>
+sudo dd if=DaniOS-linux.1.1.iso of=/dev/sdX bs=4M status=progress oflag=sync</code></pre>
     <p class="note">También sirve Ventoy, balenaEtcher o GNOME Disks. <strong>Ojo:</strong> <code>/dev/sdX</code> es el USB, no el disco del sistema.</p>
   </section>
 
@@ -362,7 +376,7 @@ sudo dd if=DaniOS-amd-amd64-1.1-.iso of=/dev/sdX bs=4M status=progress oflag=syn
       </div>
       <div class="feature">
         <h3>6. Código fuente y compilación</h3>
-        <p>Todos los scripts de construcción (<code>fetch-asistente.sh</code>, <code>fetch-opencode.sh</code>, configuración de Calamares y estructura ISO) son públicos en nuestro <a href="https://github.com" target="_blank" rel="noopener">repositorio de GitHub</a>.</p>
+        <p>Todos los scripts de construcción (<code>fetch-asistente.sh</code>, <code>fetch-opencode.sh</code>, configuración de Calamares y estructura ISO) son públicos en nuestro <a href="https://github.com/danielmorenovillegas2026-collab/DaniOS" target="_blank" rel="noopener">repositorio de GitHub</a>.</p>
       </div>
     </div>
   </section>
