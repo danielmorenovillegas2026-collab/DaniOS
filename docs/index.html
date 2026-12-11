@@ -7,9 +7,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>DaniOS — El futuro de la tecnología</title>
-  <meta name="description" content="DaniOS es una distribución basada en Debian 13 con instalador gráfico, cuatro escritorios para elegir (GNOME, KDE Plasma, XFCE y Cinnamon) y Dani, un asistente de voz en español que funciona sin internet.">
+  <meta name="description" content="DaniOS es una distribución basada en Debian 13 con instalador gráfico, cuatro escritorios para elegir (KDE Plasma por defecto, GNOME, XFCE y Cinnamon) y Dani, un asistente de voz en español que funciona sin internet.">
   <meta property="og:title" content="DaniOS — El futuro de la tecnología">
-  <meta property="og:description" content="Dos ISOs (AMD e NVIDIA), cuatro escritorios. Descarga DaniOS 1.0 «Café».">
+  <meta property="og:description" content="Dos ISOs (AMD e NVIDIA), cuatro escritorios. Descarga DaniOS 1.1.1 (base 1.0 «Café»).">
   <meta property="og:image" content="assets/logo.png">
   <link rel="icon" href="assets/favicon.png">
   <link rel="stylesheet" href="style.css">
@@ -21,7 +21,7 @@
     "softwareVersion": "1.0 Café",
     "operatingSystem": "Linux (Debian 13 Trixie amd64)",
     "applicationCategory": "OperatingSystem",
-    "description": "Distribución Linux basada en Debian 13 con instalador gráfico Calamares y cuatro escritorios a elegir: GNOME, KDE Plasma, XFCE y Cinnamon. Hecho por un niño fan de Linux.",
+    "description": "Distribución Linux basada en Debian 13 con instalador gráfico Calamares y cuatro escritorios a elegir: KDE Plasma (por defecto), GNOME, XFCE y Cinnamon. Hecho por un niño fan de Linux.",
     "url": "https://TU_USUARIO.github.io/DaniOS/",
     "offers": {
       "@type": "Offer",
@@ -76,7 +76,7 @@
           Búscanos en nuestro GitHub
         </a>
       </div>
-      <p class="meta">Versión 1.0 «Café» · arranque BIOS y UEFI · Secure Boot</p>
+      <p class="meta">Versión 1.0 «Café» · KDE Plasma por defecto · arranque BIOS y UEFI · Secure Boot</p>
       <p class="meta"><strong>Hecho por un niño fan de Linux :D</strong></p>
     </div>
     <div class="hero-art">
@@ -110,7 +110,7 @@
       </div>
       <div class="feature">
         <h3>Sigue siendo 1.0 «Café»</h3>
-        <p>Los archivos se llaman 1.1, pero la versión interna no cambia: mismas bases, con estas mejoras encima.</p>
+        <p>Los archivos se llaman 1.1.1, pero la versión interna no cambia: mismas bases, con estas mejoras encima.</p>
       </div>
     </div>
   </section>
@@ -128,12 +128,12 @@
       <article class="card">
         <h3>KDE Plasma</h3>
         <p>Personalizable hasta el infinito. Apps: Dolphin, Konsole, Kate, Gwenview, Ark, Spectacle, Discover.</p>
-        <span class="tag net">Necesita internet al instalar</span>
+        <span class="tag ok">Ya incluido · sin internet</span>
       </article>
       <article class="card">
         <h3>XFCE</h3>
         <p>Ligero y rápido, ideal para equipos modestos. Apps: Thunar, Terminal, Mousepad, Ristretto, Catfish.</p>
-        <span class="tag ok">Funciona sin internet</span>
+        <span class="tag net">Descarga ~400 MB</span>
       </article>
       <article class="card">
         <h3>Cinnamon</h3>
@@ -303,7 +303,7 @@ sudo dd if=DaniOS-linux.1.1.1.iso of=/dev/sdX bs=4M status=progress oflag=sync</
     <ol class="steps">
       <li>
         <h3>Arranca desde el USB</h3>
-        <p>Entra en la sesión live de XFCE (usuario <code>danios</code>, sin contraseña). Puedes probar DaniOS sin instalar nada.</p>
+        <p>Entra en la sesión live de KDE Plasma (usuario <code>danios</code>, sin contraseña). Puedes probar DaniOS sin instalar nada.</p>
       </li>
       <li>
         <h3>Abre «Instalar DaniOS»</h3>
@@ -336,7 +336,7 @@ sudo dd if=DaniOS-linux.1.1.1.iso of=/dev/sdX bs=4M status=progress oflag=sync</
 
     <details>
       <summary>¿Necesito internet para instalar?</summary>
-      <p><strong>XFCE no</strong>: viene completo en la ISO. GNOME, KDE Plasma y Cinnamon descargan sus paquetes desde <code>deb.debian.org</code> durante la instalación.</p>
+      <p><strong>KDE Plasma sí</strong>: viene completo en la ISO. GNOME, XFCE y Cinnamon descargan sus paquetes desde <code>deb.debian.org</code> durante la instalación.</p>
     </details>
     <details>
       <summary>¿Funciona con Secure Boot?</summary>
@@ -344,7 +344,7 @@ sudo dd if=DaniOS-linux.1.1.1.iso of=/dev/sdX bs=4M status=progress oflag=sync</
     </details>
     <details>
       <summary>¿Qué requisitos tiene?</summary>
-      <p>CPU x86-64 (Intel o AMD), 2 GB de RAM para XFCE (4 GB recomendado para GNOME/KDE) y unos 20 GB de disco. La ISO necesita unos 12 GB para instalar.</p>
+      <p>CPU x86-64 (Intel o AMD), 4 GB de RAM recomendados para KDE Plasma/GNOME (2 GB mínimo con XFCE) y unos 20 GB de disco. La ISO necesita unos 12 GB para instalar.</p>
     </details>
     <details>
       <summary>¿Por qué no hay contraseña?</summary>
@@ -393,7 +393,7 @@ sudo dd if=DaniOS-linux.1.1.1.iso of=/dev/sdX bs=4M status=progress oflag=sync</
       </div>
       <div class="feature">
         <h3>2. Instalador Calamares</h3>
-        <p>Usa <strong>Calamares</strong> con branding propio de DaniOS. Durante la instalación permite elegir entre XFCE (offline completo), GNOME, KDE Plasma o Cinnamon, instalando automáticamente las apps nativas de cada entorno.</p>
+        <p>Usa <strong>Calamares</strong> con branding propio de DaniOS. Durante la instalación permite elegir entre KDE Plasma (offline completo), GNOME, XFCE o Cinnamon, instalando automáticamente las apps nativas de cada entorno.</p>
       </div>
       <div class="feature">
         <h3>3. Asistente Dani y OpenCode</h3>
