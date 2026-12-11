@@ -85,7 +85,7 @@
   </section>
 
   <section id="novedades" class="wrap">
-    <h2>Lo nuevo en DaniOS 1.1</h2>
+    <h2>Lo nuevo en DaniOS 1.1.1</h2>
     <p class="sub">El orbe de Dani, activación por voz y un arranque UEFI que ya no se queda en la Shell.</p>
     <div class="features">
       <div class="feature">
@@ -248,14 +248,14 @@
           mayoría de equipos.
         </p>
         <ul class="edition-data">
-          <li><span>Archivo</span> <code>DaniOS-linux.1.1.iso</code></li>
+          <li><span>Archivo</span> <code>DaniOS-linux.1.1.1.iso</code></li>
           <li><span>Tamaño</span> <strong id="size-amd">5,5 GB</strong></li>
           <li><span>Partes</span> <strong>3</strong> · únelas con <code>unir.sh</code></li>
         </ul>
         <div class="dl-links">
-            <a class="btn primary" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1/DaniOS-linux.1.1.iso.part1">Parte 1</a>
-            <a class="btn" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1/DaniOS-linux.1.1.iso.part2">Parte 2</a>
-            <a class="btn" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1/DaniOS-linux.1.1.iso.part3">Parte 3</a>
+            <a class="btn primary" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1.1/DaniOS-linux.1.1.1.iso.part1">Parte 1</a>
+            <a class="btn" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1.1/DaniOS-linux.1.1.1.iso.part2">Parte 2</a>
+            <a class="btn" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1.1/DaniOS-linux.1.1.1.iso.part3">Parte 3</a>
           </div>
         <p class="sha">SHA-256 (ISO unida): <code id="sha-amd">0dc5de15b72d162e1b3f4fbe1e222c4b972c14718c12ce6d1db6ae126ab143c7</code></p>
       </article>
@@ -271,14 +271,14 @@
           hay NVIDIA, usa los gráficos libres igual que la edición AMD.
         </p>
         <ul class="edition-data">
-          <li><span>Archivo</span> <code>DaniOS-linux.1.1-nvidia.iso</code></li>
+          <li><span>Archivo</span> <code>DaniOS-linux.1.1.1-nvidia.iso</code></li>
           <li><span>Tamaño</span> <strong id="size-nvidia">5,5 GB</strong></li>
           <li><span>Partes</span> <strong>3</strong> · únelas con <code>unir.sh</code></li>
         </ul>
         <div class="dl-links">
-            <a class="btn primary" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1/DaniOS-linux.1.1-nvidia.iso.part1">Parte 1</a>
-            <a class="btn" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1/DaniOS-linux.1.1-nvidia.iso.part2">Parte 2</a>
-            <a class="btn" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1/DaniOS-linux.1.1-nvidia.iso.part3">Parte 3</a>
+            <a class="btn primary" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1.1/DaniOS-linux.1.1.1-nvidia.iso.part1">Parte 1</a>
+            <a class="btn" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1.1/DaniOS-linux.1.1.1-nvidia.iso.part2">Parte 2</a>
+            <a class="btn" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1.1/DaniOS-linux.1.1.1-nvidia.iso.part3">Parte 3</a>
           </div>
         <p class="sha">SHA-256 (ISO unida): <code id="sha-nvidia">28466c5ea3defce02e03438105a9fa5afece445c1430e9465e254be5d7794850</code></p>
       </article>
@@ -289,12 +289,12 @@
       Cada ISO se publica en <strong>3 partes</strong> de menos de 2 GB
       (límite de GitHub Releases). Descarga las tres en la misma carpeta y
       ejecuta <code>./unir.sh NOMBRE-DE-LA-ISO</code>: las une y comprueba el
-      SHA-256. También puedes bajar <a href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1/unir.sh"><code>unir.sh</code></a>.
+      SHA-256. También puedes bajar <a href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1.1/unir.sh"><code>unir.sh</code></a>.
     </p>
 
     <h3>Graba un USB</h3>
 <pre><code>lsblk                                  # identifica tu USB (sdc, sdd…)
-sudo dd if=DaniOS-linux.1.1.iso of=/dev/sdX bs=4M status=progress oflag=sync</code></pre>
+sudo dd if=DaniOS-linux.1.1.1.iso of=/dev/sdX bs=4M status=progress oflag=sync</code></pre>
     <p class="note">También sirve Ventoy, balenaEtcher o GNOME Disks. <strong>Ojo:</strong> <code>/dev/sdX</code> es el USB, no el disco del sistema.</p>
   </section>
 
