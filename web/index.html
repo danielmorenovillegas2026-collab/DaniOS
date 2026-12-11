@@ -9,7 +9,7 @@
   <title>DaniOS — El futuro de la tecnología</title>
   <meta name="description" content="DaniOS es una distribución basada en Debian 13 con instalador gráfico, cuatro escritorios para elegir (KDE Plasma por defecto, GNOME, XFCE y Cinnamon) y Dani, un asistente de voz en español que funciona sin internet.">
   <meta property="og:title" content="DaniOS — El futuro de la tecnología">
-  <meta property="og:description" content="Dos ISOs (AMD e NVIDIA), cuatro escritorios. Descarga DaniOS 1.1.1 (base 1.0 «Café»).">
+  <meta property="og:description" content="Una ISO para AMD, Intel y NVIDIA, cuatro escritorios. Descarga DaniOS 1.1.2 (base 1.0 «Café»).">
   <meta property="og:image" content="assets/logo.png">
   <link rel="icon" href="assets/favicon.png">
   <link rel="stylesheet" href="style.css">
@@ -57,7 +57,7 @@
       <h1>DaniOS</h1>
       <p class="slogan">El futuro de la tecnología</p>
       <p class="lead">
-        Debian, a tu manera: una ISO para AMD/Intel y otra para NVIDIA,
+        Debian, a tu manera: una sola ISO para AMD, Intel y NVIDIA,
         con cuatro escritorios. Elige <strong>GNOME</strong>,
         <strong>KDE Plasma</strong>, <strong>XFCE</strong> o
         <strong>Cinnamon</strong> en el instalador y
@@ -66,7 +66,7 @@
         tu asistente de voz, te entiende en español.
       </p>
       <div class="cta">
-        <a class="btn primary" href="#descargar">Descargar <small>AMD / NVIDIA</small></a>
+        <a class="btn primary" href="#descargar">Descargar <small>Una sola ISO</small></a>
         <a class="btn ghost" href="#novedades">✨ Lo nuevo</a>
         <a class="btn ghost" href="#instalar">Cómo instalarlo</a>
         <a class="btn ghost" href="https://github.com/danielmorenovillegas2026-collab/DaniOS" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; border-color: #6e7681; background: rgba(255,255,255,0.06);">
@@ -85,8 +85,8 @@
   </section>
 
   <section id="novedades" class="wrap">
-    <h2>Lo nuevo en DaniOS 1.1.1</h2>
-    <p class="sub">El orbe de Dani, activación por voz y un arranque UEFI que ya no se queda en la Shell.</p>
+    <h2>Lo nuevo en DaniOS 1.1.2</h2>
+    <p class="sub">Instalador con diseño nuevo, gestor de paquetes «dani» y la voz de Dani más conversadora.</p>
     <div class="features">
       <div class="feature">
         <h3>Orbe flotante de Dani</h3>
@@ -109,14 +109,33 @@
         <p>KDE Plasma viene por defecto y puedes elegir GNOME, XFCE o Cinnamon en la misma pantalla de Calamares.</p>
       </div>
       <div class="feature">
+        <h3>Instalador con diseño nuevo</h3>
+        <p>Calamares renovado en violeta y rosa: ventana más grande, botones redondeados, barra de progreso con degradado y pantalla de bienvenida nueva.</p>
+      </div>
+      <div class="feature">
+        <h3>Gestor de paquetes «dani»</h3>
+        <p>Olvida los comandos largos: <code>sudo dani update</code>, <code>sudo dani upgrade</code>, <code>sudo dani install PAQUETE</code>. También entiende <code>actualizar</code>, <code>instalar</code> y <code>buscar</code>.</p>
+      </div>
+      <div class="feature">
         <h3>Sigue siendo 1.0 «Café»</h3>
-        <p>Los archivos se llaman 1.1.1, pero la versión interna no cambia: mismas bases, con estas mejoras encima.</p>
+        <p>Los archivos se llaman 1.1.2, pero la versión interna no cambia: mismas bases, con estas mejoras encima.</p>
       </div>
     </div>
+
+    <ol class="lista-nuevo">
+      <li><strong>Instalador rediseñado</strong> — colores violeta y rosa, ventana más grande, botones redondeados, barra de progreso con degradado y pantalla de bienvenida nueva.</li>
+      <li><strong>Gestor de paquetes «dani»</strong> — <code>sudo dani update</code>, <code>sudo dani upgrade</code>, <code>sudo dani install PAQUETE</code>, <code>sudo dani remove PAQUETE</code> y <code>dani buscar TEXTO</code>. También entiende <code>actualizar</code>, <code>mejorar</code>, <code>instalar</code>, <code>quitar</code> y <code>lista</code>.</li>
+      <li><strong>Una sola ISO</strong> — funciona en AMD, Intel y NVIDIA. Se eliminó la edición NVIDIA; el driver propietario se instala con <code>sudo dani install nvidia-driver</code>.</li>
+      <li><strong>Dani conversa más</strong> — opiniones sobre DaniOS, charla, definiciones, moneda, dados, historias y ayuda con Linux.</li>
+      <li><strong>Orbe flotante</strong> — se activa diciendo «Dani» o «asistente de voz».</li>
+      <li><strong>Instalador que sí funciona</strong> — permisos setuid restaurados y <code>pkexec</code> con entorno gráfico desde la sesión KDE.</li>
+      <li><strong>Arranque EFI de rescate</strong> — el instalador deja <code>/EFI/BOOT/BOOTX64.EFI</code> para que el equipo arranque siempre.</li>
+      <li><strong>Nombre nuevo</strong> — el archivo se llama <code>DaniOS-linux1.1.2.iso</code>; por dentro sigue siendo 1.0 «Café».</li>
+    </ol>
   </section>
 
   <section id="escritorios" class="wrap">
-    <h2>Dos ISOs, cuatro escritorios</h2>
+    <h2>Una ISO, cuatro escritorios</h2>
     <p class="sub">Mismo sistema base e instalador. Elige la edición según tu tarjeta gráfica y, dentro, el escritorio que prefieras.</p>
 
     <div class="cards">
@@ -185,8 +204,8 @@
         <p>Habla con el PC en español: «abre firefox», «sube el volumen», «qué hora es». Funciona <strong>sin internet</strong> y sin cuentas.</p>
       </div>
       <div class="feature">
-        <h3>NVIDIA lista para usar</h3>
-        <p>Si el instalador detecta una GPU NVIDIA, pone el driver propietario automáticamente. En AMD e Intel no toca nada.</p>
+        <h3>Funciona también en NVIDIA</h3>
+        <p>Arranca en AMD, Intel y NVIDIA con gráficos libres. Si quieres el driver propietario, se instala en un minuto con <code>sudo dani install nvidia-driver</code>.</p>
       </div>
       <div class="feature">
         <h3>Estable con backports</h3>
@@ -232,69 +251,40 @@
       </p>
     </div>
     <p class="sub">
-      Dos ediciones, el mismo DaniOS. Elige según tu tarjeta gráfica:
-      las dos traen los cuatro escritorios, opencode y el asistente <strong>Dani</strong>.
+      Una sola ISO para todos. Trae los cuatro escritorios, opencode y el asistente <strong>Dani</strong>.
     </p>
 
     <div class="editions">
       <article class="edition">
         <div class="edition-head">
-          <h3>DaniOS AMD</h3>
-          <span class="tag ok">También Intel</span>
+          <h3>DaniOS 1.1.2</h3>
+          <span class="tag ok">AMD · Intel · NVIDIA</span>
         </div>
         <p>
-          Gráficos libres con <strong>Mesa</strong>, <strong>Vulkan</strong> y
-          firmware AMD. Es la opción más compatible y la que funciona en la
-          mayoría de equipos.
+          Gráficos libres con <strong>Mesa</strong>, <strong>Vulkan</strong> y firmware.
+          En NVIDIA arranca desde el primer momento; el driver propietario se instala
+          cuando quieras con <code>sudo dani install nvidia-driver</code>.
         </p>
         <ul class="edition-data">
-          <li><span>Archivo</span> <code>DaniOS-linux.1.1.1.iso</code></li>
-          <li><span>Tamaño</span> <strong id="size-amd">5,5 GB</strong></li>
-          <li><span>Partes</span> <strong>3</strong> · únelas con <code>unir.sh</code></li>
+          <li><span>Archivo</span> <code>DaniOS-linux1.1.2.iso</code></li>
+          <li><span>Tamaño</span> <strong>5,2 GB</strong></li>
+          <li><span>Descarga</span> <strong>un solo archivo, sin partes</strong></li>
         </ul>
         <div class="dl-links">
-            <a class="btn primary" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1.1/DaniOS-linux.1.1.1.iso.part1">Parte 1</a>
-            <a class="btn" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1.1/DaniOS-linux.1.1.1.iso.part2">Parte 2</a>
-            <a class="btn" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1.1/DaniOS-linux.1.1.1.iso.part3">Parte 3</a>
-          </div>
-        <p class="sha">SHA-256 (ISO unida): <code id="sha-amd">0dc5de15b72d162e1b3f4fbe1e222c4b972c14718c12ce6d1db6ae126ab143c7</code></p>
-      </article>
-
-      <article class="edition">
-        <div class="edition-head">
-          <h3>DaniOS NVIDIA</h3>
-          <span class="tag net">Driver propietario</span>
+          <a class="btn primary" href="https://gofile.io/d/ih0U3Byf">Descargar ISO</a>
         </div>
-        <p>
-          Para equipos con tarjeta <strong>NVIDIA</strong>. El instalador
-          detecta la GPU y pone el driver propietario automáticamente. Si no
-          hay NVIDIA, usa los gráficos libres igual que la edición AMD.
-        </p>
-        <ul class="edition-data">
-          <li><span>Archivo</span> <code>DaniOS-linux.1.1.1-nvidia.iso</code></li>
-          <li><span>Tamaño</span> <strong id="size-nvidia">5,5 GB</strong></li>
-          <li><span>Partes</span> <strong>3</strong> · únelas con <code>unir.sh</code></li>
-        </ul>
-        <div class="dl-links">
-            <a class="btn primary" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1.1/DaniOS-linux.1.1.1-nvidia.iso.part1">Parte 1</a>
-            <a class="btn" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1.1/DaniOS-linux.1.1.1-nvidia.iso.part2">Parte 2</a>
-            <a class="btn" href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1.1/DaniOS-linux.1.1.1-nvidia.iso.part3">Parte 3</a>
-          </div>
-        <p class="sha">SHA-256 (ISO unida): <code id="sha-nvidia">28466c5ea3defce02e03438105a9fa5afece445c1430e9465e254be5d7794850</code></p>
+        <p class="sha">SHA-256: <code>6f7ed1043f018d3c50ff3945e23368e020b896d0f72466efdc47252bf2d731c3</code></p>
       </article>
     </div>
 
-
     <p class="note">
-      Cada ISO se publica en <strong>3 partes</strong> de menos de 2 GB
-      (límite de GitHub Releases). Descarga las tres en la misma carpeta y
-      ejecuta <code>./unir.sh NOMBRE-DE-LA-ISO</code>: las une y comprueba el
-      SHA-256. También puedes bajar <a href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/download/v1.1.1/unir.sh"><code>unir.sh</code></a>.
+      Un solo archivo, sin partes ni scripts. Espejo de respaldo en
+      <a href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/tag/v1.1.2">GitHub Releases</a>.
     </p>
 
     <h3>Graba un USB</h3>
 <pre><code>lsblk                                  # identifica tu USB (sdc, sdd…)
-sudo dd if=DaniOS-linux.1.1.1.iso of=/dev/sdX bs=4M status=progress oflag=sync</code></pre>
+sudo dd if=DaniOS-linux1.1.2.iso of=/dev/sdX bs=4M status=progress oflag=sync</code></pre>
     <p class="note">También sirve Ventoy, balenaEtcher o GNOME Disks. <strong>Ojo:</strong> <code>/dev/sdX</code> es el USB, no el disco del sistema.</p>
   </section>
 
@@ -359,12 +349,12 @@ sudo dd if=DaniOS-linux.1.1.1.iso of=/dev/sdX bs=4M status=progress oflag=sync</
       <p>Es un asistente local que escucha en español y ejecuta comandos: abrir aplicaciones, cambiar volumen o brillo, decir la hora, buscar, tomar notas, hacer capturas o apagar el equipo. Está en el menú y en el escritorio. El reconocimiento de voz funciona <strong>sin internet</strong> (Vosk) y la voz es <code>espeak-ng</code>.</p>
     </details>
     <details>
-      <summary>¿Qué edición descargo, AMD o NVIDIA?</summary>
-      <p>Si tu tarjeta es <strong>NVIDIA</strong>, descarga la edición NVIDIA: el instalador pondrá el driver propietario. Si es <strong>AMD</strong> o <strong>Intel</strong>, descarga la edición AMD, que trae Mesa, Vulkan y el firmware libre. Si no estás seguro, la edición AMD es la más compatible.</p>
+      <summary>¿Funciona con mi tarjeta gráfica?</summary>
+      <p>Sí. La ISO trae <strong>Mesa</strong>, <strong>Vulkan</strong> y firmware libre para AMD e Intel, y arranca en NVIDIA con los gráficos libres. Solo hay una ISO para todos.</p>
     </details>
     <details>
-      <summary>¿Funciona con tarjetas NVIDIA?</summary>
-      <p>Sí, con la edición NVIDIA. Durante la instalación detecta la GPU e instala el driver propietario y el firmware. En equipos AMD o Intel no se instala nada extra. Con Secure Boot activo tendrás que inscribir la clave MOK (o desactivarlo) para que el módulo cargue.</p>
+      <summary>¿Y el driver propietario de NVIDIA?</summary>
+      <p>Se instala cuando tú quieras: <code>sudo dani install nvidia-driver</code>. Con Secure Boot activo tendrás que inscribir la clave MOK (o desactivarlo) para que el módulo cargue.</p>
     </details>
     <details>
       <summary>¿Es Debian estable?</summary>
@@ -372,7 +362,7 @@ sudo dd if=DaniOS-linux.1.1.1.iso of=/dev/sdX bs=4M status=progress oflag=sync</
     </details>
       <details>
       <summary>¿Qué tiene de diferente esta distro respecto a Debian puro?</summary>
-      <p>Mientras que Debian puro requiere instalar firmware Wi-Fi/Bluetooth, microcódigo y configurar permisos por separado, DaniOS viene listo desde el primer arranque con 4 escritorios a elegir en Calamares (GNOME, KDE Plasma, XFCE y Cinnamon), ediciones separadas para AMD/Intel y NVIDIA, <strong>opencode</strong> y el asistente de voz <strong>Dani</strong> preinstalados, además de branding propio.</p>
+      <p>Mientras que Debian puro requiere instalar firmware Wi-Fi/Bluetooth, microcódigo y configurar permisos por separado, DaniOS viene listo desde el primer arranque con 4 escritorios a elegir en Calamares (GNOME, KDE Plasma, XFCE y Cinnamon), una sola ISO para AMD, Intel y NVIDIA, un gestor de paquetes propio (<code>dani</code>), <strong>opencode</strong> y el asistente de voz <strong>Dani</strong> preinstalados, además de branding propio.</p>
     </details>
     <details>
       <summary>¿Dónde descargo o reviso el código fuente de DaniOS?</summary>
@@ -404,8 +394,8 @@ sudo dd if=DaniOS-linux.1.1.1.iso of=/dev/sdX bs=4M status=progress oflag=sync</
         <p>La sesión Live inicia con usuario <code>danios</code> sin contraseña. Tras instalar, se activa autologin y <code>sudo</code> sin clave por comodidad (puedes activarla cuando quieras con <code>sudo passwd</code>). Tus recursos se guardan en <code>/opt/danios/files</code>.</p>
       </div>
       <div class="feature">
-        <h3>5. Ediciones AMD / Intel y NVIDIA</h3>
-        <p>La edición <strong>AMD/Intel</strong> incluye Mesa, Vulkan y firmware libre; la edición <strong>NVIDIA</strong> detecta tu tarjeta gráfica durante la instalación y configura los controladores propietarios automáticamente.</p>
+        <h3>5. Una ISO para todos y gestor «dani»</h3>
+        <p>Una sola imagen trae Mesa, Vulkan y firmware libre para AMD e Intel, y arranca también en NVIDIA (el driver propietario se instala aparte). Incluye <code>dani</code>, un gestor de paquetes sencillo: <code>sudo dani update</code>, <code>sudo dani upgrade</code>, <code>sudo dani install PAQUETE</code>, <code>dani buscar TEXTO</code>.</p>
       </div>
       <div class="feature">
         <h3>6. Código fuente y compilación</h3>
