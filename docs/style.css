@@ -660,3 +660,10 @@ footer img { image-rendering: pixelated; }
   box-shadow: 0 10px 30px -12px rgba(236, 72, 153, .8);
 }
 .visor-volver:hover { filter: brightness(1.08); }
+
+.web-version {
+  margin: 10px 0 0;
+  font-size: .82rem;
+  color: var(--muted);
+  letter-spacing: .02em;
+}
