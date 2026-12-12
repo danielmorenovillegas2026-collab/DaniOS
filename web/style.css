@@ -389,6 +389,18 @@ pre code {
 }
 .sha code { font-size: .72rem; }
 
+.cons {
+  margin: .7rem 0 0;
+  padding: .55rem .7rem;
+  border-left: 3px solid #b91c1c;
+  background: #2a1215;
+  border-radius: 6px;
+  color: #fca5a5;
+  font-size: .86rem;
+  line-height: 1.45;
+}
+.cons strong { color: #fecaca; }
+
 /* ---------- pasos ---------- */
 
 .steps {
