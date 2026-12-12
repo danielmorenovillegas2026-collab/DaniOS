@@ -542,3 +542,25 @@ footer img { image-rendering: pixelated; }
 }
 
 .lista-nuevo strong { color: var(--text); }
+
+/* Capturas */
+.shots {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+}
+.shots a {
+  display: block;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--panel);
+  box-shadow: 0 12px 32px rgba(0,0,0,.35);
+  transition: transform .18s ease, border-color .18s ease;
+}
+.shots a:hover {
+  transform: translateY(-3px);
+  border-color: var(--cyan-dark);
+}
+.shots img { width: 100%; height: auto; display: block; }
