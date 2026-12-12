@@ -39,4 +39,4 @@ dani buscar navegador
 
 - Web: https://danielmorenovillegas2026-collab.github.io/DaniOS/
 - GitHub: https://github.com/danielmorenovillegas2026-collab/DaniOS
-- Espejo de descarga: https://gofile.io/d/N6PQ93LV
+- Espejo de descarga: https://downloads.sourceforge.net/project/danios-linux/DaniOS-linux-1.1.3.iso
