@@ -39,4 +39,4 @@ dani buscar navegador
 
 - Web: https://danielmorenovillegas2026-collab.github.io/DaniOS/
 - GitHub: https://github.com/danielmorenovillegas2026-collab/DaniOS
-- Espejo de descarga: https://gofile.io/d/fpiFMfFg
+- Espejo de descarga: https://gofile.io/d/KbZno2BF
