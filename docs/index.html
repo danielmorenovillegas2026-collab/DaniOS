@@ -16,7 +16,7 @@
   <meta property="og:description" content="Una ISO para AMD, Intel y NVIDIA, cuatro escritorios. Descarga DaniOS 1.1.3 «Aurora» (base 1.0 «Café»).">
   <meta property="og:image" content="assets/logo.png">
   <link rel="icon" href="assets/favicon.png">
-  <link rel="stylesheet" href="style.css?v=1.1.3d">
+  <link rel="stylesheet" href="style.css?v=1.1.3e">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -74,7 +74,7 @@
         <a class="btn primary" href="#descargar">Descargar <small>Una sola ISO</small></a>
         <a class="btn ghost" href="#novedades">✨ Lo nuevo</a>
         <a class="btn ghost" href="#instalar">Cómo instalarlo</a>
-        <a class="btn ghost" href="https://github.com/danielmorenovillegas2026-collab/DaniOS" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; border-color: #6e7681; background: rgba(255,255,255,0.06);">
+        <a class="btn ghost" href="https://github.com/danielmorenovillegas2026-collab/DaniOS" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px;">
           <svg height="18" width="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
             <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path>
           </svg>
@@ -187,11 +187,18 @@
   </section>
 
   <section id="porque" class="wrap">
-    <h2>¿Por qué instalar DaniOS?</h2>
-    <p class="sub">Pensado para darte la estabilidad de Debian 13 sin las complicaciones iniciales.</p>
-    <div style="text-align: center; margin: 18px 0 26px;">
-      <img src="assets/danios-debian.png" alt="DaniOS y Debian 13" style="width: 210px; max-width: 100%; height: auto;">
+  <div class="porque-top">
+    <div>
+      <h2>¿Por qué instalar DaniOS?</h2>
+      <p class="sub">Pensado para darte la estabilidad de Debian 13 sin las complicaciones iniciales.</p>
+      <div class="porque-debian">
+        <img src="assets/danios-debian.png" alt="DaniOS y Debian 13">
+      </div>
     </div>
+    <div class="porque-art">
+      <img src="assets/aurora-mascota.png" alt="Pingüino de DaniOS «Aurora»">
+    </div>
+  </div>
     <div class="features">
       <div class="feature">
         <h3>Listo desde el minuto uno</h3>
@@ -511,5 +518,54 @@ sudo dd if=DaniOS-linux-1.1.3.iso of=/dev/sdX bs=4M status=progress oflag=sync</
   });
 </script>
 
+
+<div id="visor" class="visor" hidden>
+  <button type="button" class="visor-volver" id="visor-volver">← Volver</button>
+  <img id="visor-img" src="" alt="Captura ampliada de DaniOS">
+</div>
+
+<script>
+(function () {
+  var visor = document.getElementById('visor');
+  var foto = document.getElementById('visor-img');
+  var volver = document.getElementById('visor-volver');
+  if (!visor || !foto || !volver) return;
+
+  function pintar(src, alt) {
+    foto.src = src;
+    foto.alt = alt || 'Captura ampliada de DaniOS';
+    visor.hidden = false;
+    document.body.style.overflow = 'hidden';
+    volver.focus();
+  }
+  function cerrar() {
+    visor.hidden = true;
+    foto.src = '';
+    document.body.style.overflow = '';
+  }
+  function atras() {
+    if (history.state && history.state.visor) history.back();
+    else cerrar();
+  }
+
+  document.querySelectorAll('.shots a').forEach(function (enlace) {
+    enlace.addEventListener('click', function (e) {
+      var img = enlace.querySelector('img');
+      e.preventDefault();
+      pintar(enlace.getAttribute('href'), img ? img.alt : '');
+      history.pushState({ visor: 1 }, '');
+    });
+  });
+
+  volver.addEventListener('click', atras);
+  visor.addEventListener('click', function (e) { if (e.target === visor) atras(); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !visor.hidden) atras();
+  });
+  window.addEventListener('popstate', function () {
+    if (!visor.hidden) cerrar();
+  });
+})();
+</script>
 </body>
 </html>
