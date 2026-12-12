@@ -9,10 +9,10 @@
   <title>DaniOS — El futuro de la tecnología</title>
   <meta name="description" content="DaniOS es una distribución basada en Debian 13 con instalador gráfico, cuatro escritorios para elegir (KDE Plasma por defecto, GNOME, XFCE y Cinnamon) y Dani, un asistente de voz en español que funciona sin internet.">
   <meta property="og:title" content="DaniOS — El futuro de la tecnología">
-  <meta property="og:description" content="Una ISO para AMD, Intel y NVIDIA, cuatro escritorios. Descarga DaniOS 1.1.2 (base 1.0 «Café»).">
+  <meta property="og:description" content="Una ISO para AMD, Intel y NVIDIA, cuatro escritorios. Descarga DaniOS 1.1.3 «Aurora» (base 1.0 «Café»).">
   <meta property="og:image" content="assets/logo.png">
   <link rel="icon" href="assets/favicon.png">
-  <link rel="stylesheet" href="style.css?v=1.1.2">
+  <link rel="stylesheet" href="style.css?v=1.1.3">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -76,7 +76,7 @@
           Búscanos en nuestro GitHub
         </a>
       </div>
-      <p class="meta">Versión 1.0 «Café» · KDE Plasma por defecto · arranque BIOS y UEFI · Secure Boot</p>
+      <p class="meta">Versión 1.1.3 «Aurora» (base 1.0 «Café») · KDE Plasma por defecto · arranque BIOS y UEFI · Secure Boot</p>
       <p class="meta"><strong>Hecho por un niño fan de Linux :D</strong></p>
     </div>
     <div class="hero-art">
@@ -85,52 +85,54 @@
   </section>
 
   <section id="novedades" class="wrap">
-    <h2>Lo nuevo en DaniOS 1.1.2</h2>
-    <p class="sub">Instalador con diseño nuevo, gestor de paquetes «dani» y la voz de Dani más conversadora.</p>
+    <h2>Lo nuevo en DaniOS 1.1.3 «Aurora»</h2>
+    <p class="sub">Tu pingüino en la terminal, modos de voz, sonidos propios y tres apps nuevas. La base sigue siendo 1.0 «Café».</p>
     <div class="features">
       <div class="feature">
-        <h3>Orbe flotante de Dani</h3>
-        <p>Arriba y centrado, como Siri: sin ventana ni bordes. Pulsa el orbe para hablar o escribir, y se cierra solo al terminar.</p>
+        <h3>Arranque con mensaje</h3>
+        <p>La pantalla de inicio ya no es solo un pingüino: muestra «Preparando DaniOS 1.1.3 «Aurora»» con barra de progreso mientras carga.</p>
       </div>
       <div class="feature">
-        <h3>«Dani» o «asistente de voz»</h3>
-        <p>Di cualquiera de las dos frases para despertarlo. También entiende <em>dany</em>, <em>danni</em>, <em>daniel</em> y <em>dane</em>.</p>
+        <h3>fastfetch con tu pingüino</h3>
+        <p>Abre una terminal y verás el logo de DaniOS en ASCII, junto al sistema, el núcleo, la CPU, la RAM y el disco.</p>
       </div>
       <div class="feature">
-        <h3>Habla o escribe</h3>
-        <p>Pídele «abre firefox», «sube el volumen» o «cuánto es 7×8». Las cuentas las resuelve en local, sin internet.</p>
+        <h3>«dani gaming»</h3>
+        <p><code>sudo dani gaming</code> activa 32 bits e instala Steam, Lutris, GameMode, MangoHud, Vulkan y los drivers Mesa que faltan.</p>
       </div>
       <div class="feature">
-        <h3>Arranque UEFI arreglado</h3>
-        <p>El instalador deja el cargador de rescate <code>/EFI/BOOT/BOOTX64.EFI</code>, así el equipo arranca aunque el firmware no guarde la entrada.</p>
+        <h3>Modos de voz</h3>
+        <p>Dile «modo estudio» (abre LibreOffice), «modo noche» (luz cálida y brillo bajo), «modo juego» o «modo no molestar».</p>
       </div>
       <div class="feature">
-        <h3>Un instalador, cuatro escritorios</h3>
-        <p>KDE Plasma viene por defecto y puedes elegir GNOME, XFCE o Cinnamon en la misma pantalla de Calamares.</p>
+        <h3>Notas en DaniOS/files</h3>
+        <p>«Dani, anota…» guarda la nota en <code>~/DaniOS/files/notas.txt</code>, siempre local y sin cuentas.</p>
       </div>
       <div class="feature">
-        <h3>Instalador con diseño nuevo</h3>
-        <p>Calamares renovado en violeta y rosa: ventana más grande, botones redondeados, barra de progreso con degradado y pantalla de bienvenida nueva.</p>
+        <h3>Sonidos originales</h3>
+        <p>Inicio de sesión, avisos y errores con melodías propias de DaniOS, y un sonido de bienvenida al entrar.</p>
       </div>
       <div class="feature">
-        <h3>Gestor de paquetes «dani»</h3>
-        <p>Olvida los comandos largos: <code>sudo dani update</code>, <code>sudo dani upgrade</code>, <code>sudo dani install PAQUETE</code>. También entiende <code>actualizar</code>, <code>instalar</code> y <code>buscar</code>.</p>
+        <h3>Tres apps nuevas</h3>
+        <p>Centro de bienvenida (sale la primera vez), Ajustes rápidos (tema, fondos y asistente) y Apariencia de DaniOS.</p>
       </div>
       <div class="feature">
-        <h3>Sigue siendo 1.0 «Café»</h3>
-        <p>Los archivos se llaman 1.1.2, pero la versión interna no cambia: mismas bases, con estas mejoras encima.</p>
+        <h3>Instalador que arranca siempre</h3>
+        <p>Calamares crea el puente <code>/EFI/debian</code> que necesita el GRUB firmado de Debian, así el sistema instalado no se queda en negro.</p>
       </div>
     </div>
 
     <ol class="lista-nuevo">
-      <li><strong>Instalador rediseñado</strong> — colores violeta y rosa, ventana más grande, botones redondeados, barra de progreso con degradado y pantalla de bienvenida nueva.</li>
-      <li><strong>Gestor de paquetes «dani»</strong> — <code>sudo dani update</code>, <code>sudo dani upgrade</code>, <code>sudo dani install PAQUETE</code>, <code>sudo dani remove PAQUETE</code> y <code>dani buscar TEXTO</code>. También entiende <code>actualizar</code>, <code>mejorar</code>, <code>instalar</code>, <code>quitar</code> y <code>lista</code>.</li>
-      <li><strong>Una sola ISO</strong> — funciona en AMD, Intel y NVIDIA. Se eliminó la edición NVIDIA; el driver propietario se instala con <code>sudo dani install nvidia-driver</code>.</li>
-      <li><strong>Dani conversa más</strong> — opiniones sobre DaniOS, charla, definiciones, moneda, dados, historias y ayuda con Linux.</li>
-      <li><strong>Orbe flotante</strong> — se activa diciendo «Dani» o «asistente de voz».</li>
-      <li><strong>Instalador que sí funciona</strong> — permisos setuid restaurados y <code>pkexec</code> con entorno gráfico desde la sesión KDE.</li>
-      <li><strong>Arranque EFI de rescate</strong> — el instalador deja <code>/EFI/BOOT/BOOTX64.EFI</code> para que el equipo arranque siempre.</li>
-      <li><strong>Nombre nuevo</strong> — el archivo se llama <code>DaniOS-linux1.1.2.iso</code>; por dentro sigue siendo 1.0 «Café».</li>
+      <li><strong>Pantalla de arranque nueva</strong> — pingüino, mensaje «Preparando DaniOS 1.1.3 «Aurora»» y barra de progreso, en lugar del logo mudo.</li>
+      <li><strong>fastfetch personalizado</strong> — el pingüino con gafas de sol aparece al abrir la terminal, una sola vez por sesión.</li>
+      <li><strong><code>sudo dani gaming</code></strong> — un comando deja el equipo listo para jugar: Steam, Lutris, GameMode, MangoHud, Vulkan y Mesa de 32 y 64 bits.</li>
+      <li><strong>Modos de voz</strong> — «modo estudio», «modo noche», «modo día», «modo juego» y «modo no molestar», todos desde el asistente Dani.</li>
+      <li><strong>Notas ordenadas</strong> — «Dani, anota…» escribe en <code>~/DaniOS/files/notas.txt</code>; «lee mis notas» te las recuerda.</li>
+      <li><strong>Sonidos de DaniOS</strong> — tema de sonido propio para inicio de sesión, avisos y errores, activo de fábrica.</li>
+      <li><strong>Centro de bienvenida</strong> — aparece la primera vez que entras y se puede abrir siempre desde el menú.</li>
+      <li><strong>Ajustes rápidos y Apariencia</strong> — tema claro/oscuro, fondos de DaniOS, color de acento y activar o no el asistente al iniciar sesión.</li>
+      <li><strong>Instalador arreglado</strong> — se añade el puente <code>/EFI/debian/grub.cfg</code> para que el GRUB firmado encuentre su configuración y el sistema instalado arranque siempre.</li>
+      <li><strong>Sigue siendo 1.0 «Café»</strong> — el archivo se llama <code>DaniOS-linux1.1.3.iso</code>; por dentro la base no cambia.</li>
     </ol>
   </section>
 
@@ -247,7 +249,7 @@
     <div class="callout" style="margin-bottom: 24px;">
       <h3>🚧 Nota del creador (En desarrollo activo)</h3>
       <p>
-        ¡Hola chicos! He visto que en Reddit han comentado que todavía se parece mucho a Debian. Tienen razón: esta versión 1.0 «Café» es apenas la base inicial. Ya estoy trabajando para hacerla mucho más diferente y única. ¡Espérense un momento que seguimos mejorándola! :D
+        ¡Hola chicos! He visto que en Reddit han comentado que todavía se parece mucho a Debian. Tienen razón: esta versión 1.1.3 «Aurora» (base 1.0 «Café») es apenas el comienzo. Ya estoy trabajando para hacerla mucho más diferente y única. ¡Espérense un momento que seguimos mejorándola! :D
       </p>
     </div>
     <p class="sub">
@@ -257,7 +259,7 @@
     <div class="editions">
       <article class="edition">
         <div class="edition-head">
-          <h3>DaniOS 1.1.2</h3>
+          <h3>DaniOS 1.1.3 «Aurora»</h3>
           <span class="tag ok">AMD · Intel · NVIDIA</span>
         </div>
         <p>
@@ -266,25 +268,26 @@
           cuando quieras con <code>sudo dani install nvidia-driver</code>.
         </p>
         <ul class="edition-data">
-          <li><span>Archivo</span> <code>DaniOS-linux1.1.2.iso</code></li>
+          <li><span>Archivo</span> <code>DaniOS-linux1.1.3.iso</code></li>
           <li><span>Tamaño</span> <strong>5,2 GB</strong></li>
           <li><span>Descarga</span> <strong>un solo archivo, sin partes</strong></li>
         </ul>
         <div class="dl-links">
-          <a class="btn primary" href="https://gofile.io/d/ih0U3Byf">Descargar ISO</a>
+          <a class="btn primary" href="https://gofile.io/d/fpiFMfFg">Descargar ISO</a>
         </div>
-        <p class="sha">SHA-256: <code>6f7ed1043f018d3c50ff3945e23368e020b896d0f72466efdc47252bf2d731c3</code></p>
+        <p class="sha">SHA-256: <code>641681aec110fb4a58b94f36c650704a4698bb9915728ed7cdcdc97d4cc12a2e</code></p>
       </article>
     </div>
 
     <p class="note">
-      Un solo archivo, sin partes ni scripts. Espejo de respaldo en
-      <a href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/tag/v1.1.2">GitHub Releases</a>.
+      Un solo archivo, sin partes ni scripts. Notas de la versión y código en
+      <a href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/tag/v1.1.3">GitHub Releases</a>.
+      <br><strong>Sin internet también se puede:</strong> con KDE Plasma, Dani y todas las apps de la ISO funcionan offline; solo GNOME, XFCE y Cinnamon descargan paquetes al instalar.
     </p>
 
     <h3>Graba un USB</h3>
 <pre><code>lsblk                                  # identifica tu USB (sdc, sdd…)
-sudo dd if=DaniOS-linux1.1.2.iso of=/dev/sdX bs=4M status=progress oflag=sync</code></pre>
+sudo dd if=DaniOS-linux1.1.3.iso of=/dev/sdX bs=4M status=progress oflag=sync</code></pre>
     <p class="note">También sirve Ventoy, balenaEtcher o GNOME Disks. <strong>Ojo:</strong> <code>/dev/sdX</code> es el USB, no el disco del sistema.</p>
   </section>
 
@@ -325,8 +328,8 @@ sudo dd if=DaniOS-linux1.1.2.iso of=/dev/sdX bs=4M status=progress oflag=sync</c
     <h2>Preguntas frecuentes</h2>
 
     <details>
-      <summary>¿Necesito internet para instalar?</summary>
-      <p><strong>KDE Plasma sí</strong>: viene completo en la ISO. GNOME, XFCE y Cinnamon descargan sus paquetes desde <code>deb.debian.org</code> durante la instalación.</p>
+      <summary>¿Necesito internet para instalar y usar DaniOS?</summary>
+      <p><strong>No para KDE Plasma.</strong> KDE viene completo dentro de la ISO y todas sus aplicaciones (navegador, LibreOffice, reproductor, ajustes, Dani y las apps nuevas) funcionan <strong>sin internet</strong> desde el primer arranque; solo necesitas conexión para lo que tú quieras descargar después. Si eliges GNOME, XFCE o Cinnamon, el instalador sí descarga sus paquetes desde <code>deb.debian.org</code>, así que para esos tres conviene tener internet durante la instalación.</p>
     </details>
     <details>
       <summary>¿Funciona con Secure Boot?</summary>
@@ -374,7 +377,7 @@ sudo dd if=DaniOS-linux1.1.2.iso of=/dev/sdX bs=4M status=progress oflag=sync</c
 
   <section id="documentacion" class="wrap">
     <h2>Documentación de DaniOS</h2>
-    <p class="sub">Guía técnica y arquitectura de cómo está construido y cómo usar DaniOS 1.0 «Café».</p>
+    <p class="sub">Guía técnica y arquitectura de cómo está construido y cómo usar DaniOS 1.1.3 «Aurora».</p>
 
     <div class="features">
       <div class="feature">
@@ -407,7 +410,7 @@ sudo dd if=DaniOS-linux1.1.2.iso of=/dev/sdX bs=4M status=progress oflag=sync</c
 <footer>
   <img src="assets/icon.png" alt="" width="24" height="25">
   <p>
-    DaniOS 1.0 «Café» · <strong>Hecho por un niño fan de Linux :D</strong> · basado en
+    DaniOS 1.1.3 «Aurora» · <strong>Hecho por un niño fan de Linux :D</strong> · basado en
     <a href="https://debian.org" rel="noopener">Debian</a>.
     Debian es una marca registrada de Software in the Public Interest, Inc.
   </p>
