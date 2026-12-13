@@ -718,3 +718,35 @@ footer img { image-rendering: pixelated; }
 .roadmap ul { margin: 0; padding-left: 20px; display: grid; gap: 8px; }
 .roadmap li { color: var(--muted); }
 .roadmap strong { color: var(--text); }
+
+/* ============================================================
+   Acento «Polaris» — blanco hielo + cian estrella
+   Se suma a la base Aurora sin cambiar la paleta.
+   ============================================================ */
+:root {
+  --polaris:      #dceeff;
+  --polaris-glow: #5eead4;
+}
+
+.wrap h2 { position: relative; padding-bottom: 12px; }
+.wrap h2::after {
+  content: "";
+  position: absolute;
+  left: 0; bottom: 0;
+  width: 58px; height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--polaris), var(--polaris-glow));
+  opacity: .85;
+}
+
+.web-version { color: var(--polaris); }
+.web-version::before { content: "✦ "; color: var(--polaris-glow); }
+
+.roadmap { border-left: 2px solid rgba(94, 234, 212, .45); }
+.roadmap h3::before { content: "✦ "; color: var(--polaris-glow); }
+
+.btn.primary:hover { box-shadow: 0 12px 34px -14px rgba(94, 234, 212, .55); }
+
+.tabla thead th { color: var(--polaris); }
+
+.star { color: var(--polaris-glow); }
