@@ -1,24 +1,24 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sun, 13 Dec 2026 15:20:59 +0000
+Date: Sun, 13 Dec 2026 15:26:32 +0000
 Description: Repositorio oficial de DaniOS
 Label: DaniOS
 Origin: DaniOS
 Suite: stable
 MD5Sum:
- eba7e8b8a34788b9fd58f432f5e7cd7e              179 Release
- f022ba57c39c0cd8d577e772d466832e              893 main/binary-amd64/Packages
- 3a84fd21f0ca42d0cf1d302c3e0e97d7              624 main/binary-amd64/Packages.gz
+ 86e792d9e30f0f1277c4c78c44aff123              179 Release
+ 0d4990ccf0e148cdfd43e1df99077825              897 main/binary-amd64/Packages
+ 033dfbf30fd9565247c71a70b288d87b              627 main/binary-amd64/Packages.gz
 SHA1:
- 7bf82ec9b92d1f4191558c57a99c77f78aa8bad6              179 Release
- d4c9b7519634cbaa1a368dbebcace09dede0b125              893 main/binary-amd64/Packages
- 42bf57cbe2f1e57d5100fb1348afc4de346d38db              624 main/binary-amd64/Packages.gz
+ d84e4d81776908064795b4e2c4fe0d01f825296b              179 Release
+ 852ad8dfb1443447191131a0076bc50b9094b2c2              897 main/binary-amd64/Packages
+ 1c7b93a58c573acfa1f76b4ade933ba94283c1db              627 main/binary-amd64/Packages.gz
 SHA256:
- 8e6e0218ed4fd2c9fe9175404569a880a727339e5d4f22c72a91768bf2986395              179 Release
- f8dc9821bec7f2edbdb4a06bf39fab240ed650e33ee4fe2c4775163fc3ca609b              893 main/binary-amd64/Packages
- 1fb8db060456504926e9e3a610e569eb2e093ecd102cb8588d60b5d61930fb0d              624 main/binary-amd64/Packages.gz
+ c1b28c9b628e02cbe4133139f36c7f6b11864a6f1f0fc523b0da1a4202d6bf78              179 Release
+ bf92220514e17acd925748335b13cb4981546be761e77d86144532a54e2dd82a              897 main/binary-amd64/Packages
+ 6328f0d7556d0393261f21259030c4ad3afa7384b528e94c653f28561fb3885d              627 main/binary-amd64/Packages.gz
 SHA512:
- bcb55acf81f84b494188f7eeeca4504c070ccf712d34fa05dfc3708ac2a1e4cee4efa17975a995740a02dfdddb1ee727edf36288e451f66dd9e1e59dad94dd58              179 Release
- 44575d17cbf06e65b454d496c9e92c0b8fb12148521c3e736d9617a33da195a111951d78c1bd7fd6ceeeecbdcc24fa874488b493ea100d54a7667bf21c45bc14              893 main/binary-amd64/Packages
- aa8d5c86c072c1f8dda606d0c4e09356e953308662cc3282a771af7877efc2e891fbfa4beace3ed3677f9edb9839e2d95d14f8fe4b63990a3b4498392a7dbcfc              624 main/binary-amd64/Packages.gz
+ dfe8a23e0246aba15b76464e7ea36154ca09e8dc011d16a79378a5a27403df03dc506710cafe52e0ec4c4159dc5a08e79f6f0f89be91ac3caf12a6bca1cfc620              179 Release
+ b1cfcc44d32d1c73be8428b8af1b832a22599f82d9cde3456e053b4af9b3c66c82cb607956c8dada368951f94f3db1ab20df8962a9022cc9a1faa4f200a84706              897 main/binary-amd64/Packages
+ f2e3a07c69cd7b4070a8128dbb7ef4632ff8e11dee64016bc342aca1bd0d4d5d3de6db5409f35e4e4ab92d1eff274015677fa797328c701c7e853c6ed4e47ba2              627 main/binary-amd64/Packages.gz

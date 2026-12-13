@@ -14,7 +14,7 @@
 # ------------------------------------------------------------
 set -euo pipefail
 
-VERSION="${1:-1.1.3}"
+VERSION="${1:-1.1.3+2}"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 ROOTFS="/home/danielmv/iso-work/rebuild/rootfs"
 REPO="$ROOT/docs/repo"
@@ -64,7 +64,7 @@ mkdir -p "$pkg/DEBIAN" \
 # binarios (sin el binario gigante de opencode, que va aparte)
 for f in dani danios-ajustes danios-apariencia danios-asistente \
          danios-bienvenida danios-branding-firstboot danios-dani-escucha \
-         danios-installer danios-installer-live; do
+         danios-installer danios-installer-live danios-seguridad; do
     [ -f "$ROOTFS/usr/local/bin/$f" ] && install -m 0755 "$ROOTFS/usr/local/bin/$f" "$pkg/usr/local/bin/$f"
 done
 
@@ -108,6 +108,14 @@ EOF
 cat > "$pkg/DEBIAN/postinst" <<'EOF'
 #!/bin/sh
 set -e
+
+# Seguridad por defecto: en un sistema instalado no debe quedar el
+# autologin del modo Live. En Live no se toca nada (no hay clave).
+if ! grep -qw 'boot=live' /proc/cmdline 2>/dev/null && [ ! -d /run/live ]; then
+    rm -f /etc/lightdm/lightdm.conf.d/50-danios-live.conf
+    rm -f /etc/sudoers.d/010-danios-live
+fi
+
 if command -v update-desktop-database >/dev/null 2>&1; then
     update-desktop-database -q /usr/share/applications || true
 fi
@@ -116,6 +124,10 @@ if command -v gtk-update-icon-cache >/dev/null 2>&1; then
 fi
 exit 0
 EOF
+
+cat > "$pkg/DEBIAN/conffiles" <<'EOF'
+EOF
+rm -f "$pkg/DEBIAN/conffiles"
 chmod 0755 "$pkg/DEBIAN/postinst"
 
 mkdir -p "$REPO/pool/main/d"
