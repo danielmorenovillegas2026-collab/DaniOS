@@ -16,7 +16,7 @@
   <meta property="og:description" content="Una ISO para AMD, Intel y NVIDIA, cuatro escritorios. Descarga DaniOS 1.1.3 «Aurora» (base 1.0 «Café»).">
   <meta property="og:image" content="assets/logo.png">
   <link rel="icon" href="assets/favicon.png">
-  <link rel="stylesheet" href="style.css?v=1.1.3h">
+  <link rel="stylesheet" href="style.css?v=1.1.3i">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -458,6 +458,16 @@ sudo dani upgrade</code></pre>
     <p>DaniOS empezó como un proyecto personal de un estudiante al que le gusta Linux. La idea era sencilla: que instalar Debian fuera tan fácil como instalar Windows, sin renunciar a la estabilidad de Debian.</p>
     <p>Hoy es una distribución con identidad propia: cuatro escritorios en una sola ISO, asistente de voz en español que funciona sin internet, aplicaciones propias y un instalador que deja el sistema listo desde el primer arranque. El código y la web son abiertos, no hay telemetría y el proyecto no se financia con publicidad ni con datos de sus usuarios.</p>
     <p>Desde la 1.1.3 las actualizaciones ya no obligan a reinstalar la ISO: llegan por el repositorio propio. La 1.2 añadirá <strong>seguridad por defecto</strong> (sin inicio de sesión automático ni sudo sin contraseña al instalar) y un <strong>centro gráfico</strong> para activar el modo gaming o instalar drivers con un clic. Si encuentras un fallo o tienes una idea, escríbenos en <a href="https://discord.gg/3W47z3XMg" target="_blank" rel="noopener">Discord</a> o en <a href="https://github.com/danielmorenovillegas2026-collab/DaniOS/issues" target="_blank" rel="noopener">GitHub Issues</a>.</p>
+
+    <div class="roadmap">
+      <h3>Hoja de ruta</h3>
+      <ul>
+        <li><strong>Ya disponible (1.1.3+2, por el repositorio):</strong> actualizaciones sin reinstalar la ISO, Ajustes con drivers, modo gaming y Flatpak, y seguridad por defecto en los equipos ya instalados.</li>
+        <li><strong>En la ISO 1.2:</strong> instalar sin autologin de fábrica, Flatpak y Flathub listos al primer arranque y una voz neuronal en español para Dani (Piper TTS).</li>
+        <li><strong>Más adelante:</strong> dominio propio y mediciones de consumo de RAM publicadas junto a cada versión.</li>
+      </ul>
+    </div>
+
   </section>
 
   <section id="faq" class="wrap">
@@ -506,6 +516,14 @@ sudo dani upgrade</code></pre>
     <details>
       <summary>¿Dónde descargo o reviso el código fuente de DaniOS?</summary>
       <p>Todo el código y los scripts de construcción están publicados en nuestra <a href="https://github.com/danielmorenovillegas2026-collab/DaniOS" target="_blank" rel="noopener">cuenta oficial de GitHub</a>, a la que también puedes entrar directamente desde el botón <strong>«Búscanos en nuestro GitHub»</strong> al principio de esta página. Para avisos, soporte y charla, entra en nuestro <a href="https://discord.gg/3W47z3XMg" target="_blank" rel="noopener">Discord oficial</a>.</p>
+    </details>
+    <details>
+      <summary>¿Tengo que reinstalar para actualizar?</summary>
+      <p>No. Desde la 1.1.3, DaniOS tiene un <a href="#actualizaciones">repositorio propio firmado</a>: añades el paquete <code>danios-repo</code> una vez y a partir de ahí actualizas con <code>sudo dani upgrade</code>. Las mejoras de las aplicaciones y de los ajustes llegan sin volver a descargar la ISO.</p>
+    </details>
+    <details>
+      <summary>¿El sistema instalado pide contraseña?</summary>
+      <p>Sí. El acceso sin contraseña existe solo en el modo Live, porque no hay datos que proteger. Al instalar, Calamares configura tu usuario con la contraseña que eliges y elimina el <code>sudo</code> sin clave. En los equipos con la 1.1.3 instalada, la actualización <code>1.1.3+2</code> quita también el inicio de sesión automático. Si prefieres la comodidad de entrar sin teclear la clave, se activa desde <strong>Ajustes rápidos → Inicio rápido sin contraseña</strong>, y queda siempre bajo tu control.</p>
     </details>
   </section>
 
