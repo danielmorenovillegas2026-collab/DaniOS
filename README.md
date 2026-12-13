@@ -1,15 +1,33 @@
 # DaniOS
 
-DaniOS 1.1.3 «Aurora» (base 1.0 «Café») — Distribución Linux basada en Debian 13
+DaniOS 1.2 «Polaris» (base 1.0 «Café») — Distribución Linux basada en Debian 13
 con **KDE Plasma por defecto** y 4 escritorios a elegir (GNOME, XFCE y Cinnamon),
 más el asistente de voz **Dani** offline y el gestor de paquetes **`dani`**.
 
 Una sola ISO para AMD, Intel y NVIDIA. Se puede instalar y usar **sin internet**
 con KDE Plasma: el escritorio y todas sus apps vienen dentro de la ISO.
 
-Descarga: https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/tag/v1.1.3
+Descarga: https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/tag/v1.2
 
 Web: https://danielmorenovillegas2026-collab.github.io/DaniOS/
+
+## Lo nuevo en 1.2 «Polaris»
+
+- **Seguridad por defecto**: al instalar ya no hay autologin ni `sudo` sin
+  contraseña. En Live se mantiene la comodidad.
+- **Actualizaciones sin reinstalar la ISO**: repositorio APT propio y firmado
+  (`sudo dani repo`, después `sudo dani upgrade`).
+- **Ajustes rápidos con botones**: modo gaming, driver NVIDIA, Flatpak,
+  repositorio e inicio rápido, sin abrir una terminal.
+- **`sudo dani nvidia`** y **`sudo dani flatpak`**: un comando para cada cosa.
+- **`dani voz`**: lista, cambia y descarga voces neuronales de Piper.
+- **`danios-seguridad`**: consulta y cambia el estado de la cuenta.
+- **Arranque «Polaris»**: pantalla de carga y menú de arranque nuevos, con
+  acento blanco hielo (`#dceeff`) y cian (`#5eead4`) sobre la base Aurora.
+
+Se conserva todo lo de la 1.1.3: fastfetch con el pingüino, `dani gaming`, modos
+de voz, sonidos propios, Centro de bienvenida, Ajustes rápidos, Apariencia y el
+arreglo de arranque `/EFI/debian/grub.cfg`.
 
 ## Lo nuevo en 1.1.3 «Aurora»
 
@@ -56,7 +74,7 @@ sudo dani update && sudo dani upgrade
 - Clave de firma: `7373 A33E 5AC3 4E92`
 - Paquete de configuración: `repo/danios-repo_1.0_all.deb`
 
-El paquete `danios-apps` (versión `1.1.3+3`) incluye además:
+El paquete `danios-apps` (versión `1.2`) incluye además:
 
 - **Seguridad por defecto** en equipos instalados: sin autologin y con `sudo`
   pidiendo contraseña. El modo Live no se toca.

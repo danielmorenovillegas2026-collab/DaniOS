@@ -1,17 +1,17 @@
 Package: danios-apps
 Architecture: all
-Version: 1.1.3+3
+Version: 1.2
 Priority: optional
 Section: misc
 Maintainer: Daniel Moreno <danielmorenovillegas2026@gmail.com>
 Installed-Size: 1128
 Depends: python3, python3-gi, gir1.2-gtk-3.0, espeak-ng
-Filename: pool/main/d/danios-apps_1.1.3+3_all.deb
+Filename: pool/main/d/danios-apps_1.2_all.deb
 Size: 312116
-MD5sum: 00af1fa9153c7356654886cd5595044a
-SHA1: 9516b6d5659f1aa3eb5f67ca766761b0d47b0c92
-SHA256: 62c2af6f4c79fc8ef688aef31d8edb269c8d7cf043f08622cc157fbed8330b44
-SHA512: c312f30a169f4b7d5430d0839ed533e15d3671d1357fd6d1cf9f9c43e3a971ec6a1f88009a1eac926aa3b09cc6ac2d7c08a3aab25ba553192a2b803d77bdcbd2
+MD5sum: 2c0c2f4af37be8d1282e770df375a931
+SHA1: 94b2c12f9dffeeb0dca098592226ec2f45d76d19
+SHA256: 21a6d8da03e23bdfe1734396128f0098716c6cc266de5a6edcb9845e813fb522
+SHA512: 0b13a311880589c9bbcf786f4e70738305964641fd91d05f8a59d05cc3067cd9ed9fecb9fb01b1e6e0a8f58c5ed13b0422c4687c2cc05c4ddd3bc5d8a5b02c8a
 Homepage: https://danielmorenovillegas2026-collab.github.io/DaniOS/
 Description: Aplicaciones propias de DaniOS
  Incluye el gestor de paquetes "dani", el Centro de bienvenida,
