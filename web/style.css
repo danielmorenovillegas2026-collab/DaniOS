@@ -750,3 +750,27 @@ footer img { image-rendering: pixelated; }
 .tabla thead th { color: var(--polaris); }
 
 .star { color: var(--polaris-glow); }
+
+/* Aviso de la próxima versión */
+.chip-polaris {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 14px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: .86rem;
+  font-weight: 700;
+  letter-spacing: .01em;
+  color: #eaf7ff;
+  background: linear-gradient(100deg, rgba(94, 234, 212, .18), rgba(220, 238, 255, .07));
+  border: 1px solid rgba(94, 234, 212, .5);
+  box-shadow: 0 0 30px -12px rgba(94, 234, 212, .75);
+  text-decoration: none;
+}
+.chip-polaris:hover { background: linear-gradient(100deg, rgba(94, 234, 212, .26), rgba(220, 238, 255, .10)); }
+.chip-polaris .dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--polaris-glow);
+  box-shadow: 0 0 12px var(--polaris-glow);
+}
