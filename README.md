@@ -65,6 +65,14 @@ El paquete `danios-apps` (versión `1.1.3+3`) incluye además:
 - **`dani voz`** para listar, cambiar y descargar voces neuronales de Piper en
   español (la 1.1.3 ya trae `es_MX-ald-medium` y funciona sin internet).
 
+
+## Identidad visual
+
+- **Aurora** es la paleta base: noche profunda con degradados rosa (`#ec4899`) y morado (`#8b5cf6`).
+- **Polaris** es el acento de la serie 1.2: blanco hielo (`#dceeff`) y cian estrella (`#5eead4`).
+  Vive en los detalles (subrayado de títulos, sello de versión, bordes, hovers), no en un recoloreado completo.
+- Regla práctica: si algo es «Aurora» se queda como está; lo nuevo de la 1.2 usa Polaris.
+
 ## Enlaces
 
 - Web: https://danielmorenovillegas2026-collab.github.io/DaniOS/
