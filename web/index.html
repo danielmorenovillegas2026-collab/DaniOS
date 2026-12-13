@@ -16,7 +16,7 @@
   <meta property="og:description" content="Una ISO para AMD, Intel y NVIDIA, cuatro escritorios. Descarga DaniOS 1.1.3 «Aurora» (base 1.0 «Café»).">
   <meta property="og:image" content="assets/logo.png">
   <link rel="icon" href="assets/favicon.png">
-  <link rel="stylesheet" href="style.css?v=1.1.3f">
+  <link rel="stylesheet" href="style.css?v=1.1.3g">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -25,7 +25,7 @@
     "softwareVersion": "1.0 Café",
     "operatingSystem": "Linux (Debian 13 Trixie amd64)",
     "applicationCategory": "OperatingSystem",
-    "description": "Distribución Linux basada en Debian 13 con instalador gráfico Calamares y cuatro escritorios a elegir: KDE Plasma (por defecto), GNOME, XFCE y Cinnamon. Hecho por un niño fan de Linux.",
+    "description": "Distribución Linux basada en Debian 13 con instalador gráfico Calamares y cuatro escritorios a elegir: KDE Plasma, GNOME, XFCE y Cinnamon. Libre, en español y sin telemetría.",
     "url": "https://TU_USUARIO.github.io/DaniOS/",
     "offers": {
       "@type": "Offer",
@@ -49,6 +49,8 @@
     <a href="#incluye">Qué incluye</a>
     <a href="#descargar">Descargar</a>
     <a href="#instalar">Instalar</a>
+    <a href="#comparativa">Comparativa</a>
+    <a href="#proyecto">Proyecto</a>
     <a href="#faq">FAQ</a>
     <a href="#documentacion">Documentación</a>
   </nav>
@@ -88,7 +90,7 @@
         </a>
       </div>
       <p class="meta">Versión 1.1.3 «Aurora» (base 1.0 «Café») · KDE Plasma por defecto · arranque BIOS y UEFI · Secure Boot</p>
-      <p class="meta"><strong>Hecho por un niño fan de Linux :D</strong></p>
+      <p class="meta">Proyecto libre · Sin telemetría · Hecho en español</p>
     </div>
     <div class="hero-art">
       <img src="assets/logo.png" alt="Logo de DaniOS: pingüino con gafas de sol y el texto DaniOS">
@@ -409,6 +411,34 @@ sudo dd if=DaniOS-linux-1.1.3.iso of=/dev/sdX bs=4M status=progress oflag=sync</
     </div>
   </section>
 
+  <section id="comparativa" class="wrap">
+    <h2>DaniOS frente a otras opciones</h2>
+    <p class="sub">Funciones reales de la 1.1.3, sin eslóganes. Debian y Ubuntu son excelentes sistemas; DaniOS añade comodidad sobre Debian.</p>
+    <div class="tabla-wrap">
+      <table class="tabla">
+        <thead>
+          <tr><th></th><th>DaniOS</th><th>Debian puro</th><th>Ubuntu</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Escritorios en una sola ISO</td><td><strong>4</strong> (KDE, GNOME, XFCE, Cinnamon)</td><td>1 (el que descargues)</td><td>1 (GNOME)</td></tr>
+          <tr><td>Asistente de voz en español sin internet</td><td><strong>Sí</strong></td><td>No</td><td>No</td></tr>
+          <tr><td>Apps propias (Dani, Ajustes, Apariencia)</td><td><strong>Sí</strong></td><td>No</td><td>No</td></tr>
+          <tr><td>Elegir escritorio durante la instalación</td><td><strong>Sí</strong> (Calamares)</td><td>No</td><td>No</td></tr>
+          <tr><td>Telemetría activada por defecto</td><td>No</td><td>No</td><td>Sí (<code>ubuntu-report</code>, se puede desactivar)</td></tr>
+          <tr><td>Precio</td><td>Gratis</td><td>Gratis</td><td>Gratis</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Datos de la versión 1.1.3. El consumo de RAM medido se publicará con la 1.2.</p>
+  </section>
+
+  <section id="proyecto" class="wrap">
+    <h2>Sobre el proyecto</h2>
+    <p>DaniOS empezó como un proyecto personal de un estudiante al que le gusta Linux. La idea era sencilla: que instalar Debian fuera tan fácil como instalar Windows, sin renunciar a la estabilidad de Debian.</p>
+    <p>Hoy es una distribución con identidad propia: cuatro escritorios en una sola ISO, asistente de voz en español que funciona sin internet, aplicaciones propias y un instalador que deja el sistema listo desde el primer arranque. El código y la web son abiertos, no hay telemetría y el proyecto no se financia con publicidad ni con datos de sus usuarios.</p>
+    <p>La versión 1.2 dará el salto a actualizaciones sin reinstalar la ISO, más seguridad por defecto y una tienda gráfica para instalar drivers y modo gaming con un clic. Si encuentras un fallo o tienes una idea, escríbenos en <a href="https://discord.gg/3W47z3XMg" target="_blank" rel="noopener">Discord</a> o en <a href="https://github.com/danielmorenovillegas2026-collab/DaniOS/issues" target="_blank" rel="noopener">GitHub Issues</a>.</p>
+  </section>
+
   <section id="faq" class="wrap">
     <h2>Preguntas frecuentes</h2>
 
@@ -499,9 +529,10 @@ sudo dd if=DaniOS-linux-1.1.3.iso of=/dev/sdX bs=4M status=progress oflag=sync</
 <footer>
   <img src="assets/icon.png" alt="" width="24" height="25">
   <p>
-    DaniOS 1.1.3 «Aurora» · <strong>Hecho por un niño fan de Linux :D</strong> · basado en
+    DaniOS 1.1.3 «Aurora» · Proyecto libre basado en
     <a href="https://debian.org" rel="noopener">Debian</a> ·
-    <a href="https://discord.gg/3W47z3XMg" target="_blank" rel="noopener">Discord</a>.
+    <a href="https://discord.gg/3W47z3XMg" target="_blank" rel="noopener">Discord</a> ·
+    <a href="https://github.com/danielmorenovillegas2026-collab/DaniOS" target="_blank" rel="noopener">GitHub</a>.
     Debian es una marca registrada de Software in the Public Interest, Inc.
   </p>
   <p class="web-version">Web actualizada · DaniOS 1.1.3 «Aurora» · 12 dic 2026</p>
