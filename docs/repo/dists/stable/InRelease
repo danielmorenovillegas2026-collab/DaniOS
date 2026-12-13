@@ -1,0 +1,43 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Sun, 13 Dec 2026 15:20:59 +0000
+Description: Repositorio oficial de DaniOS
+Label: DaniOS
+Origin: DaniOS
+Suite: stable
+MD5Sum:
+ eba7e8b8a34788b9fd58f432f5e7cd7e              179 Release
+ f022ba57c39c0cd8d577e772d466832e              893 main/binary-amd64/Packages
+ 3a84fd21f0ca42d0cf1d302c3e0e97d7              624 main/binary-amd64/Packages.gz
+SHA1:
+ 7bf82ec9b92d1f4191558c57a99c77f78aa8bad6              179 Release
+ d4c9b7519634cbaa1a368dbebcace09dede0b125              893 main/binary-amd64/Packages
+ 42bf57cbe2f1e57d5100fb1348afc4de346d38db              624 main/binary-amd64/Packages.gz
+SHA256:
+ 8e6e0218ed4fd2c9fe9175404569a880a727339e5d4f22c72a91768bf2986395              179 Release
+ f8dc9821bec7f2edbdb4a06bf39fab240ed650e33ee4fe2c4775163fc3ca609b              893 main/binary-amd64/Packages
+ 1fb8db060456504926e9e3a610e569eb2e093ecd102cb8588d60b5d61930fb0d              624 main/binary-amd64/Packages.gz
+SHA512:
+ bcb55acf81f84b494188f7eeeca4504c070ccf712d34fa05dfc3708ac2a1e4cee4efa17975a995740a02dfdddb1ee727edf36288e451f66dd9e1e59dad94dd58              179 Release
+ 44575d17cbf06e65b454d496c9e92c0b8fb12148521c3e736d9617a33da195a111951d78c1bd7fd6ceeeecbdcc24fa874488b493ea100d54a7667bf21c45bc14              893 main/binary-amd64/Packages
+ aa8d5c86c072c1f8dda606d0c4e09356e953308662cc3282a771af7877efc2e891fbfa4beace3ed3677f9edb9839e2d95d14f8fe4b63990a3b4498392a7dbcfc              624 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEERmW3OEOYDMwxQc4ac3OjPlrDTpIFAmset9sACgkQc3OjPlrD
+TpJm0RAAkygX8qkhQbMRgSyWGkyHWolAOonOnz5XrJ7ZW593A7vxVj2uVN6KeUbU
+/f0OvkKMbHjEgU8FDsYRLM6JVdlzcH9tESv3rdsuu2SruHQbT65wAKwMX2em2ynC
+fhaewcLQiaEOhTLO5A8DDfPfiRDZ5O5XTDrrCjl3Uq9CEMfxL8LD6GKcB6qm8Rz0
+jJouuwn8QE5/wTEVqO/1KUcrnAFGpTq6JtQNbssOWud9qOmK9s6TAs6vNGLTsBtu
+mpSSr0RNTlqo1KUeqATjcMvVnotiohmhieQQ0+rv8rGuGvvbjBQfoU5BoPL3LCIV
+WHz28j5CHUQANxlVDKqDPIy3qfBRBCvVoZA4NiCKxKC/p1aFZ1y16x5q/3iKdvF8
+VUxWigljNqX10KTACPMKxO+eIveIboZ0MyjWF/x3z9K45m0BDVtoSIgYnkCLqivQ
+WSDEH1WwEIwR+hViapDahehpQU0KjnokF4zKpI07/71aA+GM9zvxaPbwtkybAq2r
+WoCkcYlQvbkeHfK0vvITrDpl/9z0Vfab46vFGWx+lhyv1604tuuwiTmcL/zBzzTs
+MvqkHQ+Bxi66jf19X6AKYNY8WNrd1pTgZNFDBj/h8n6n1OzwaB0YgzJUWanXsyoH
+z4+pucW/oJywzplUuRnZpeadjQaW5AfpXCsgy4rjZbUvhvUH1SI=
+=/K+D
+-----END PGP SIGNATURE-----
