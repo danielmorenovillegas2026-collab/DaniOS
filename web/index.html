@@ -10,13 +10,13 @@
   <meta http-equiv="Expires" content="0">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a0612">
-  <title>DaniOS — El futuro de la tecnología</title>
+  <title>DaniOS — Linux en español, listo desde el primer arranque</title>
   <meta name="description" content="DaniOS es una distribución basada en Debian 13 con instalador gráfico, cuatro escritorios para elegir (KDE Plasma por defecto, GNOME, XFCE y Cinnamon) y Dani, un asistente de voz en español que funciona sin internet.">
-  <meta property="og:title" content="DaniOS — El futuro de la tecnología">
-  <meta property="og:description" content="Una ISO para AMD, Intel y NVIDIA, cuatro escritorios. Descarga DaniOS 1.1.3 «Aurora» (base 1.0 «Café»).">
+  <meta property="og:title" content="DaniOS — Linux en español, listo desde el primer arranque">
+  <meta property="og:description" content="Una ISO para AMD, Intel y NVIDIA, cuatro escritorios. Descarga DaniOS 1.2 «Polaris» (base 1.0 «Café»).">
   <meta property="og:image" content="assets/logo.png">
   <link rel="icon" href="assets/favicon.png">
-  <link rel="stylesheet" href="style.css?v=1.2b">
+  <link rel="stylesheet" href="style.css?v=1.2c">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -63,7 +63,7 @@
     <div class="hero-text">
       <p class="eyebrow">Debian 13 «trixie» · amd64</p>
       <h1>DaniOS</h1>
-      <p class="slogan">El futuro de la tecnología</p>
+      <p class="slogan">Linux listo desde el primer arranque</p>
       <p class="lead">
         Debian, a tu manera: una sola ISO para AMD, Intel y NVIDIA,
         con cuatro escritorios. Elige <strong>GNOME</strong>,
@@ -90,10 +90,10 @@
           Únete a nuestro Discord
         </a>
       </div>
-      <p class="meta">Versión 1.1.3 «Aurora» (base 1.0 «Café») · KDE Plasma por defecto · arranque BIOS y UEFI · Secure Boot</p>
+      <p class="meta">Versión 1.2 «Polaris» (base 1.0 «Café») · KDE Plasma por defecto · arranque BIOS y UEFI · Secure Boot</p>
             <p class="meta">Proyecto libre · Sin telemetría · Hecho en español</p>
-      <a class="chip-polaris" href="#proyecto">
-        <span class="dot"></span> Próxima versión: 1.2 «Polaris» <span class="star">✦</span>
+      <a class="chip-polaris" href="#descargar">
+        <span class="dot"></span> Ya disponible: 1.2 «Polaris» <span class="star">✦</span>
       </a>
     </div>
     <div class="hero-art">
@@ -102,69 +102,57 @@
   </section>
 
   <section id="novedades" class="wrap">
-    <h2>Lo nuevo en DaniOS 1.1.3 «Aurora»</h2>
-    <p class="sub">Tu pingüino en la terminal, modos de voz, sonidos propios y tres apps nuevas. La base sigue siendo 1.0 «Café».</p>
+    <h2>Lo nuevo en DaniOS 1.2 «Polaris»</h2>
+    <p class="sub">Seguridad de fábrica, actualizaciones sin reinstalar la ISO y un centro gráfico para lo que antes pedía terminal. Misma base Debian 13.</p>
     <div class="features">
       <div class="feature">
-        <h3>Arranque con mensaje</h3>
-        <p>La pantalla de inicio ya no es solo un pingüino: muestra «Preparando DaniOS 1.1.3 «Aurora»» con barra de progreso mientras carga.</p>
+        <h3>Seguridad por defecto</h3>
+        <p>Al instalar, el sistema ya <strong>no entra solo</strong> al escritorio y <code>sudo</code> vuelve a pedir contraseña. En Live se mantiene cómodo, porque no hay datos que proteger.</p>
       </div>
       <div class="feature">
-        <h3>fastfetch con tu pingüino</h3>
-        <p>Abre una terminal y verás el logo de DaniOS en ASCII, junto al sistema, el núcleo, la CPU, la RAM y el disco.</p>
+        <h3>Actualizar sin reinstalar</h3>
+        <p>Repositorio APT propio y <strong>firmado</strong>. Añádelo una vez y después <code>sudo dani upgrade</code>; las apps se actualizan sin descargar otra ISO.</p>
       </div>
       <div class="feature">
-        <h3>«dani gaming»</h3>
-        <p><code>sudo dani gaming</code> activa 32 bits e instala Steam, Lutris, GameMode, MangoHud, Vulkan y los drivers Mesa que faltan.</p>
+        <h3>Centro gráfico</h3>
+        <p><strong>Ajustes rápidos</strong> trae botones para modo gaming, driver NVIDIA, Flatpak con Flathub, repositorio e inicio rápido.</p>
       </div>
       <div class="feature">
-        <h3>Modos de voz</h3>
-        <p>Dile «modo estudio» (abre LibreOffice), «modo noche» (luz cálida y brillo bajo), «modo juego» o «modo no molestar».</p>
+        <h3>Voz neuronal</h3>
+        <p>El asistente habla con <strong>Piper TTS</strong> en español, sin internet. El nuevo <code>dani voz</code> cambia de voz o descarga otras.</p>
       </div>
       <div class="feature">
-        <h3>Notas en DaniOS/files</h3>
-        <p>«Dani, anota…» guarda la nota en <code>~/DaniOS/files/notas.txt</code>, siempre local y sin cuentas.</p>
-      </div>
-      <div class="feature">
-        <h3>Sonidos originales</h3>
-        <p>Inicio de sesión, avisos y errores con melodías propias de DaniOS, y un sonido de bienvenida al entrar.</p>
-      </div>
-      <div class="feature">
-        <h3>Tres apps nuevas</h3>
-        <p>Centro de bienvenida (sale la primera vez), Ajustes rápidos (tema, fondos y asistente) y Apariencia de DaniOS.</p>
+        <h3>Arranque «Polaris»</h3>
+        <p>Pantalla de carga y menú de arranque nuevos, con acento blanco hielo y cian sobre la base Aurora. BIOS y UEFI con el nombre de la versión.</p>
       </div>
       <div class="feature">
         <h3>Instalador que arranca siempre</h3>
-        <p>Calamares crea el puente <code>/EFI/debian</code> que necesita el GRUB firmado de Debian, así el sistema instalado no se queda en negro.</p>
+        <p>Calamares sigue creando el puente <code>/EFI/debian</code> que necesita el GRUB firmado de Debian, así el sistema instalado no se queda en negro.</p>
       </div>
     </div>
 
     <ol class="lista-nuevo">
-      <li><strong>Pantalla de arranque nueva</strong> — pingüino, mensaje «Preparando DaniOS 1.1.3 «Aurora»» y barra de progreso, en lugar del logo mudo.</li>
-      <li><strong>fastfetch personalizado</strong> — el pingüino con gafas de sol aparece al abrir la terminal, una sola vez por sesión.</li>
-      <li><strong><code>sudo dani gaming</code></strong> — un comando deja el equipo listo para jugar: Steam, Lutris, GameMode, MangoHud, Vulkan y Mesa de 32 y 64 bits.</li>
-      <li><strong><code>sudo dani nvidia</code></strong> — instala el driver propietario de NVIDIA y el firmware necesario.</li>
-      <li><strong><code>sudo dani flatpak</code></strong> — deja Flatpak con Flathub activo y la tienda del escritorio lista para instalar Spotify, Discord, OBS o Steam.</li>
-      <li><strong><code>sudo dani seguridad</code></strong> — muestra si el equipo pide contraseña al arrancar y al usar <code>sudo</code>, y permite cambiarlo.</li>
-      <li><strong><code>dani voz</code></strong> — lista las voces neuronales instaladas, cambia la voz del asistente y descarga voces nuevas en español (España, México o Argentina).</li>
-      <li><strong>Modos de voz</strong> — «modo estudio», «modo noche», «modo día», «modo juego» y «modo no molestar», todos desde el asistente Dani.</li>
-      <li><strong>Notas ordenadas</strong> — «Dani, anota…» escribe en <code>~/DaniOS/files/notas.txt</code>; «lee mis notas» te las recuerda.</li>
-      <li><strong>Sonidos de DaniOS</strong> — tema de sonido propio para inicio de sesión, avisos y errores, activo de fábrica.</li>
-      <li><strong>Centro de bienvenida</strong> — aparece la primera vez que entras y se puede abrir siempre desde el menú.</li>
-      <li><strong>Ajustes rápidos y Apariencia</strong> — tema claro/oscuro, fondos de DaniOS, color de acento y activar o no el asistente al iniciar sesión.</li>
-      <li><strong>Instalador arreglado</strong> — se añade el puente <code>/EFI/debian/grub.cfg</code> para que el GRUB firmado encuentre su configuración y el sistema instalado arranque siempre.</li>
-      <li><strong>Sigue siendo 1.0 «Café»</strong> — el archivo se llama <code>DaniOS-linux-1.1.3.iso</code>; por dentro la base no cambia.</li>
+      <li><strong>Sin autologin al instalar</strong> — la pantalla de bienvenida pide la contraseña; el modo Live sigue entrando solo.</li>
+      <li><strong>Sin <code>sudo</code> sin contraseña</strong> en el sistema instalado, y opción de recuperarlo en Ajustes.</li>
+      <li><strong>Repositorio propio firmado</strong> — <code>sudo dani repo</code> y a partir de ahí <code>sudo dani upgrade</code>.</li>
+      <li><strong>Ajustes rápidos con botones</strong> — gaming, NVIDIA, Flatpak, repositorio e inicio rápido, sin abrir terminal.</li>
+      <li><strong><code>sudo dani flatpak</code></strong> — Flatpak con Flathub activo y la tienda del escritorio lista.</li>
+      <li><strong><code>dani voz</code></strong> — lista, cambia y descarga voces de Piper (España, México, Argentina).</li>
+      <li><strong><code>danios-seguridad</code></strong> — consulta o cambia el estado de la cuenta en cualquier momento.</li>
+      <li><strong>Pantalla de arranque «Polaris»</strong> — «DaniOS 1.2 «Polaris»» con subrayado cian y barra de progreso a juego.</li>
+      <li><strong>Menú de arranque con nombre</strong> — «DaniOS 1.2 «Polaris» — Live» en BIOS y en UEFI.</li>
+      <li><strong>Mismo instalador fiable</strong> — se conserva el arreglo de <code>/EFI/debian/grub.cfg</code> de la 1.1.3.</li>
     </ol>
   </section>
 
   <section id="capturas" class="wrap">
     <h2>Capturas</h2>
-    <p class="sub">Así se ve DaniOS 1.1.3 «Aurora» en el día a día.</p>
+    <p class="sub">Así se ve DaniOS 1.2 «Polaris» en el día a día.</p>
     <div class="shots">
-      <a href="assets/capturas/danios-1.png" target="_blank" rel="noopener"><img src="assets/capturas/danios-1.png" alt="Captura de DaniOS 1.1.3 «Aurora»" loading="lazy"></a>
-      <a href="assets/capturas/danios-2.png" target="_blank" rel="noopener"><img src="assets/capturas/danios-2.png" alt="Captura de DaniOS 1.1.3 «Aurora»" loading="lazy"></a>
-      <a href="assets/capturas/danios-3.png" target="_blank" rel="noopener"><img src="assets/capturas/danios-3.png" alt="Captura de DaniOS 1.1.3 «Aurora»" loading="lazy"></a>
-      <a href="assets/capturas/danios-4.png" target="_blank" rel="noopener"><img src="assets/capturas/danios-4.png" alt="Captura de DaniOS 1.1.3 «Aurora»" loading="lazy"></a>
+      <a href="assets/capturas/danios-1.png" target="_blank" rel="noopener"><img src="assets/capturas/danios-1.png" alt="Captura de DaniOS 1.2 «Polaris»" loading="lazy"></a>
+      <a href="assets/capturas/danios-2.png" target="_blank" rel="noopener"><img src="assets/capturas/danios-2.png" alt="Captura de DaniOS 1.2 «Polaris»" loading="lazy"></a>
+      <a href="assets/capturas/danios-3.png" target="_blank" rel="noopener"><img src="assets/capturas/danios-3.png" alt="Captura de DaniOS 1.2 «Polaris»" loading="lazy"></a>
+      <a href="assets/capturas/danios-4.png" target="_blank" rel="noopener"><img src="assets/capturas/danios-4.png" alt="Captura de DaniOS 1.2 «Polaris»" loading="lazy"></a>
     </div>
   </section>
 
@@ -293,7 +281,7 @@
       </p>
     </div>
     <div class="callout" style="margin-bottom: 24px;">
-      <h3>🚀 DaniOS 1.1.3 «Aurora» ya está aquí</h3>
+      <h3>🚀 DaniOS 1.2 «Polaris» ya está aquí</h3>
       <p>
         Prueba las apps nuevas, los sonidos, <code>sudo dani gaming</code> y el asistente
         mejorado. Si algo falla o tienes una idea, escríbenos en
@@ -310,35 +298,54 @@
     <div class="editions">
       <article class="edition">
         <div class="edition-head">
-          <h3>DaniOS 1.1.3 «Aurora»</h3>
+          <h3>DaniOS 1.2 «Polaris»</h3>
           <span class="tag ok">AMD · Intel · NVIDIA</span>
         </div>
         <p>
-          Gráficos libres con <strong>Mesa</strong>, <strong>Vulkan</strong> y firmware.
-          En NVIDIA arranca desde el primer momento; el driver propietario se instala
-          cuando quieras con <code>sudo dani install nvidia-driver</code>.
+          La versión actual. Gráficos libres con <strong>Mesa</strong>, <strong>Vulkan</strong> y firmware;
+          en NVIDIA arranca desde el primer momento y el driver propietario se instala con
+          <code>sudo dani nvidia</code> o desde Ajustes rápidos.
         </p>
         <ul class="edition-data">
-          <li><span>Archivo</span> <code>DaniOS-linux-1.1.3.iso</code></li>
-          <li><span>Tamaño</span> <strong>5,2 GB</strong></li>
+          <li><span>Archivo</span> <code>DaniOS-linux-1.2.iso</code></li>
+          <li><span>Tamaño</span> <strong>5,1 GB</strong></li>
           <li><span>Descarga</span> <strong>un solo archivo, sin partes</strong></li>
         </ul>
         <div class="dl-links">
-          <a class="btn primary" href="https://sourceforge.net/projects/danios-linux/files/DaniOS-linux-1.1.3.iso/download">Descargar ISO</a>
+          <a class="btn primary" href="https://sourceforge.net/projects/danios-linux/files/DaniOS-linux-1.2.iso/download">Descargar ISO</a>
         </div>
         <p class="note" style="font-size:.85rem;margin:.6rem 0 0">SourceForge muestra una pantalla de 2 segundos y la descarga empieza sola.</p>
-        <p class="sha">SHA-256: <code>641681aec110fb4a58b94f36c650704a4698bb9915728ed7cdcdc97d4cc12a2e</code></p>
+        <p class="sha">SHA-256: <code>f972c79468ad9be5d43237db5f8cc498aadca1c8494ea52d38896d194607751c</code></p>
       </article>
     </div>
 
     <p class="note">
       Un solo archivo, sin partes ni scripts. Notas de la versión y código en
-      <a href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/tag/v1.1.3">GitHub Releases</a>.
+      <a href="https://github.com/danielmorenovillegas2026-collab/DaniOS/releases/tag/v1.2">GitHub Releases</a>.
       <br><strong>Sin internet también se puede:</strong> con KDE Plasma, Dani y todas las apps de la ISO funcionan offline; solo GNOME, XFCE y Cinnamon descargan paquetes al instalar.
     </p>
 
     <h3 id="anteriores" style="margin-top:2rem">Versiones anteriores</h3>
     <div class="editions">
+      <article class="edition">
+        <div class="edition-head">
+          <h3>DaniOS 1.1.3 «Aurora»</h3>
+          <span class="tag">Versión anterior</span>
+        </div>
+        <p>
+          La versión anterior, con la base Aurora y el pingüino en la terminal.
+          Sigue disponible como archivo.
+        </p>
+        <ul class="edition-data">
+          <li><span>Archivo</span> <code>DaniOS-linux-1.1.3.iso</code></li>
+          <li><span>Tamaño</span> <strong>5,2 GB</strong></li>
+        </ul>
+        <div class="dl-links">
+          <a class="btn ghost" href="https://sourceforge.net/projects/danios-linux/files/DaniOS-linux-1.1.3.iso/download">Descargar ISO</a>
+        </div>
+        <p class="sha">SHA-256: <code>641681aec110fb4a58b94f36c650704a4698bb9915728ed7cdcdc97d4cc12a2e</code></p>
+        <p class="cons"><strong>Desventajas:</strong> al instalar conservaba el inicio de sesión automático del modo Live, no llevaba Flatpak con botón, ni el centro gráfico de la 1.2, ni <code>dani voz</code>. Se puede actualizar con el repositorio, sin reinstalar.</p>
+      </article>
       <article class="edition">
         <div class="edition-head">
           <h3>DaniOS 1.1.2 «Café»</h3>
@@ -382,7 +389,7 @@
 
     <h3>Graba un USB</h3>
 <pre><code>lsblk                                  # identifica tu USB (sdc, sdd…)
-sudo dd if=DaniOS-linux-1.1.3.iso of=/dev/sdX bs=4M status=progress oflag=sync</code></pre>
+sudo dd if=DaniOS-linux-1.2.iso of=/dev/sdX bs=4M status=progress oflag=sync</code></pre>
     <p class="note">También sirve Ventoy, balenaEtcher o GNOME Disks. <strong>Ojo:</strong> <code>/dev/sdX</code> es el USB, no el disco del sistema.</p>
   </section>
 
@@ -467,12 +474,12 @@ sudo dani upgrade</code></pre>
     <p>Desde la 1.1.3 las actualizaciones ya no obligan a reinstalar la ISO: llegan por el repositorio propio. La 1.2 añadirá <strong>seguridad por defecto</strong> (sin inicio de sesión automático ni sudo sin contraseña al instalar) y un <strong>centro gráfico</strong> para activar el modo gaming o instalar drivers con un clic. Si encuentras un fallo o tienes una idea, escríbenos en <a href="https://discord.gg/3W47z3XMg" target="_blank" rel="noopener">Discord</a> o en <a href="https://github.com/danielmorenovillegas2026-collab/DaniOS/issues" target="_blank" rel="noopener">GitHub Issues</a>.</p>
 
     <div class="roadmap">
-      <h3><span class="star">✦</span> Hoja de ruta · 1.2 «Polaris»</h3>
+      <h3><span class="star">✦</span> Hoja de ruta</h3>
       <ul>
         <li><strong>Ya disponible (1.1.3+2, por el repositorio):</strong> actualizaciones sin reinstalar la ISO, Ajustes con drivers, modo gaming y Flatpak, y seguridad por defecto en los equipos ya instalados.</li>
         <li><strong>Ya disponible desde la 1.1.3:</strong> voz neuronal en español con <strong>Piper TTS</strong>, que funciona sin internet; <code>espeak-ng</code> queda solo como respaldo.</li>
-        <li><strong>En la ISO 1.2 «Polaris» <span class="star">✦</span>:</strong> instalar sin autologin de fábrica y Flatpak con Flathub listo desde el primer arranque.</li>
-        <li><strong>Más adelante:</strong> dominio propio y mediciones de consumo de RAM publicadas junto a cada versión.</li>
+        <li><strong>En la 1.2:</strong> instalación sin autologin de fábrica, repositorio firmado y centro gráfico. <span class="star">✦</span></li>
+        <li><strong>Más adelante:</strong> Flatpak preinstalado de fábrica, soporte AppImage, dominio propio y mediciones de RAM publicadas junto a cada versión.</li>
       </ul>
     </div>
 
@@ -539,7 +546,7 @@ sudo dani upgrade</code></pre>
 
   <section id="documentacion" class="wrap">
     <h2>Documentación de DaniOS</h2>
-    <p class="sub">Guía técnica y arquitectura de cómo está construido y cómo usar DaniOS 1.1.3 «Aurora».</p>
+    <p class="sub">Guía técnica y arquitectura de cómo está construido y cómo usar DaniOS 1.2 «Polaris».</p>
 
     <div class="features">
       <div class="feature">
@@ -576,13 +583,13 @@ sudo dani upgrade</code></pre>
 <footer>
   <img src="assets/icon.png" alt="" width="24" height="25">
   <p>
-    DaniOS 1.1.3 «Aurora» · Proyecto libre basado en
+    DaniOS 1.2 «Polaris» · Proyecto libre basado en
     <a href="https://debian.org" rel="noopener">Debian</a> ·
     <a href="https://discord.gg/3W47z3XMg" target="_blank" rel="noopener">Discord</a> ·
     <a href="https://github.com/danielmorenovillegas2026-collab/DaniOS" target="_blank" rel="noopener">GitHub</a>.
     Debian es una marca registrada de Software in the Public Interest, Inc.
   </p>
-  <p class="web-version">Web actualizada · DaniOS 1.1.3 «Aurora» · 13 dic 2026 · próxima: 1.2 «Polaris»</p>
+  <p class="web-version">Web actualizada · DaniOS 1.2 «Polaris» · 13 dic 2026 · próxima: 1.2 «Polaris»</p>
 </footer>
 
 <script>
