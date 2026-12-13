@@ -16,7 +16,7 @@
   <meta property="og:description" content="Una ISO para AMD, Intel y NVIDIA, cuatro escritorios. Descarga DaniOS 1.1.3 «Aurora» (base 1.0 «Café»).">
   <meta property="og:image" content="assets/logo.png">
   <link rel="icon" href="assets/favicon.png">
-  <link rel="stylesheet" href="style.css?v=1.1.3g">
+  <link rel="stylesheet" href="style.css?v=1.1.3h">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -50,6 +50,7 @@
     <a href="#descargar">Descargar</a>
     <a href="#instalar">Instalar</a>
     <a href="#comparativa">Comparativa</a>
+    <a href="#actualizaciones">Actualizar</a>
     <a href="#proyecto">Proyecto</a>
     <a href="#faq">FAQ</a>
     <a href="#documentacion">Documentación</a>
@@ -432,11 +433,31 @@ sudo dd if=DaniOS-linux-1.1.3.iso of=/dev/sdX bs=4M status=progress oflag=sync</
     <p class="note">Datos de la versión 1.1.3. El consumo de RAM medido se publicará con la 1.2.</p>
   </section>
 
+  <section id="actualizaciones" class="wrap">
+    <h2>Actualizaciones sin reinstalar</h2>
+    <p class="sub">Desde la 1.1.3, DaniOS tiene su propio repositorio de paquetes firmado. Las mejoras del sistema y de las aplicaciones llegan con un par de órdenes, sin descargar otra vez la ISO de 5,5 GB.</p>
+    <ol class="pasos">
+      <li>
+        <h3>1. Añade el repositorio (solo la primera vez)</h3>
+        <p>Descarga el paquete <a href="repo/danios-repo_1.0_all.deb">danios-repo_1.0_all.deb</a> y ejecuta:</p>
+        <pre><code>cd ~/Descargas
+sudo apt install ./danios-repo_1.0_all.deb</code></pre>
+      </li>
+      <li>
+        <h3>2. Actualiza cuando quieras</h3>
+        <pre><code>sudo dani update
+sudo dani upgrade</code></pre>
+        <p>Es el mismo <code>apt</code> de Debian, así que también funciona <code>sudo apt upgrade</code> o el actualizador gráfico de tu escritorio.</p>
+      </li>
+    </ol>
+    <p class="note">Los paquetes se firman con la clave <code>7373 A33E 5AC3 4E92</code> y se publican en <a href="repo/">esta misma web</a>. Si prefieres no añadir el repositorio, puedes seguir usando <code>sudo dani</code> como siempre.</p>
+  </section>
+
   <section id="proyecto" class="wrap">
     <h2>Sobre el proyecto</h2>
     <p>DaniOS empezó como un proyecto personal de un estudiante al que le gusta Linux. La idea era sencilla: que instalar Debian fuera tan fácil como instalar Windows, sin renunciar a la estabilidad de Debian.</p>
     <p>Hoy es una distribución con identidad propia: cuatro escritorios en una sola ISO, asistente de voz en español que funciona sin internet, aplicaciones propias y un instalador que deja el sistema listo desde el primer arranque. El código y la web son abiertos, no hay telemetría y el proyecto no se financia con publicidad ni con datos de sus usuarios.</p>
-    <p>La versión 1.2 dará el salto a actualizaciones sin reinstalar la ISO, más seguridad por defecto y una tienda gráfica para instalar drivers y modo gaming con un clic. Si encuentras un fallo o tienes una idea, escríbenos en <a href="https://discord.gg/3W47z3XMg" target="_blank" rel="noopener">Discord</a> o en <a href="https://github.com/danielmorenovillegas2026-collab/DaniOS/issues" target="_blank" rel="noopener">GitHub Issues</a>.</p>
+    <p>Desde la 1.1.3 las actualizaciones ya no obligan a reinstalar la ISO: llegan por el repositorio propio. La 1.2 añadirá <strong>seguridad por defecto</strong> (sin inicio de sesión automático ni sudo sin contraseña al instalar) y un <strong>centro gráfico</strong> para activar el modo gaming o instalar drivers con un clic. Si encuentras un fallo o tienes una idea, escríbenos en <a href="https://discord.gg/3W47z3XMg" target="_blank" rel="noopener">Discord</a> o en <a href="https://github.com/danielmorenovillegas2026-collab/DaniOS/issues" target="_blank" rel="noopener">GitHub Issues</a>.</p>
   </section>
 
   <section id="faq" class="wrap">
