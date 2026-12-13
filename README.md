@@ -36,6 +36,8 @@ sudo dani nvidia            # driver propietario
 sudo dani flatpak           # Flatpak + Flathub
 sudo dani seguridad         # estado de seguridad de la cuenta
 sudo dani repo              # añade el repositorio oficial
+dani voz                    # lista / cambia la voz del asistente
+sudo dani voz instalar es_ES-davefx-medium
 dani buscar navegador
 ```
 
@@ -54,12 +56,14 @@ sudo dani update && sudo dani upgrade
 - Clave de firma: `7373 A33E 5AC3 4E92`
 - Paquete de configuración: `repo/danios-repo_1.0_all.deb`
 
-El paquete `danios-apps` (versión `1.1.3+2`) incluye además:
+El paquete `danios-apps` (versión `1.1.3+3`) incluye además:
 
 - **Seguridad por defecto** en equipos instalados: sin autologin y con `sudo`
   pidiendo contraseña. El modo Live no se toca.
 - **Ajustes rápidos** con botones para modo gaming, driver NVIDIA, Flatpak y
   el inicio rápido sin contraseña (opcional y reversible).
+- **`dani voz`** para listar, cambiar y descargar voces neuronales de Piper en
+  español (la 1.1.3 ya trae `es_MX-ald-medium` y funciona sin internet).
 
 ## Enlaces
 

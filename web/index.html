@@ -143,6 +143,7 @@
       <li><strong><code>sudo dani nvidia</code></strong> — instala el driver propietario de NVIDIA y el firmware necesario.</li>
       <li><strong><code>sudo dani flatpak</code></strong> — deja Flatpak con Flathub activo y la tienda del escritorio lista para instalar Spotify, Discord, OBS o Steam.</li>
       <li><strong><code>sudo dani seguridad</code></strong> — muestra si el equipo pide contraseña al arrancar y al usar <code>sudo</code>, y permite cambiarlo.</li>
+      <li><strong><code>dani voz</code></strong> — lista las voces neuronales instaladas, cambia la voz del asistente y descarga voces nuevas en español (España, México o Argentina).</li>
       <li><strong>Modos de voz</strong> — «modo estudio», «modo noche», «modo día», «modo juego» y «modo no molestar», todos desde el asistente Dani.</li>
       <li><strong>Notas ordenadas</strong> — «Dani, anota…» escribe en <code>~/DaniOS/files/notas.txt</code>; «lee mis notas» te las recuerda.</li>
       <li><strong>Sonidos de DaniOS</strong> — tema de sonido propio para inicio de sesión, avisos y errores, activo de fábrica.</li>
@@ -466,7 +467,8 @@ sudo dani upgrade</code></pre>
       <h3>Hoja de ruta</h3>
       <ul>
         <li><strong>Ya disponible (1.1.3+2, por el repositorio):</strong> actualizaciones sin reinstalar la ISO, Ajustes con drivers, modo gaming y Flatpak, y seguridad por defecto en los equipos ya instalados.</li>
-        <li><strong>En la ISO 1.2:</strong> instalar sin autologin de fábrica, Flatpak y Flathub listos al primer arranque y una voz neuronal en español para Dani (Piper TTS).</li>
+        <li><strong>Ya disponible desde la 1.1.3:</strong> voz neuronal en español con <strong>Piper TTS</strong>, que funciona sin internet; <code>espeak-ng</code> queda solo como respaldo.</li>
+        <li><strong>En la ISO 1.2:</strong> instalar sin autologin de fábrica y Flatpak con Flathub listo desde el primer arranque.</li>
         <li><strong>Más adelante:</strong> dominio propio y mediciones de consumo de RAM publicadas junto a cada versión.</li>
       </ul>
     </div>
@@ -498,7 +500,7 @@ sudo dani upgrade</code></pre>
     </details>
     <details>
       <summary>¿Qué es Dani, el asistente de voz?</summary>
-      <p>Es un asistente local que escucha en español y ejecuta comandos: abrir aplicaciones, cambiar volumen o brillo, decir la hora, buscar, tomar notas, hacer capturas o apagar el equipo. Está en el menú y en el escritorio. El reconocimiento de voz funciona <strong>sin internet</strong> (Vosk) y la voz es <code>espeak-ng</code>.</p>
+      <p>Es un asistente local que escucha en español y ejecuta comandos: abrir aplicaciones, cambiar volumen o brillo, decir la hora, buscar, tomar notas, hacer capturas o apagar el equipo. Está en el menú y en el escritorio. El reconocimiento de voz funciona <strong>sin internet</strong> (Vosk) y la voz es <strong>Piper TTS</strong>, también neuronal y offline; <code>espeak-ng</code> solo se usa si Piper no está disponible.</p>
     </details>
     <details>
       <summary>¿Funciona con mi tarjeta gráfica?</summary>
